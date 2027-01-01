@@ -6,11 +6,11 @@ settings:
 
 dependencies:
   '@milkdown/kit':
-    specifier: 7.19.1
-    version: 7.19.1(@codemirror/language@6.11.1)(@codemirror/state@6.5.2)(@codemirror/view@6.37.2)(typescript@5.8.3)
+    specifier: 8.0.0
+    version: 8.0.0(@codemirror/language@6.11.1)(@codemirror/state@6.5.2)(@codemirror/view@6.37.2)(micromark@4.0.2)(typescript@5.8.3)
   '@milkdown/theme-nord':
-    specifier: 7.19.1
-    version: 7.19.1
+    specifier: 8.0.0
+    version: 8.0.0
   '@type-config/strict':
     specifier: ^1.2.1
     version: 1.2.1
@@ -347,8 +347,8 @@ packages:
     resolution: {integrity: sha512-l0h88YhZFyKdXIFNfSWpyjStDjGHwZ/U7iobcK1cQQD8sejsONdQtTVU+1wVN1PBw40PiiHB1vA5S7VTfQiP9g==}
     dev: false
 
-  /@milkdown/components@7.19.1(@codemirror/language@6.11.1)(@codemirror/state@6.5.2)(@codemirror/view@6.37.2)(typescript@5.8.3):
-    resolution: {integrity: sha512-n1M0pa+79SaCFDnoJbYcsD917zNQuqCqe5bae66Q9oRpzt/froMZ4m9R2Hdk87g2MVZl3OKkotWtFTETCWc3ag==}
+  /@milkdown/components@8.0.0(@codemirror/language@6.11.1)(@codemirror/state@6.5.2)(@codemirror/view@6.37.2)(micromark@4.0.2)(typescript@5.8.3):
+    resolution: {integrity: sha512-VMBW2i2TxEngsdRA03fhVdGYky361g76EWOWhJ9uN1V2dUaZ5Ub6BnLBl04TqXxBx1eHZ/aUTrTrPufiT53LDA==}
     peerDependencies:
       '@codemirror/language': ^6
       '@codemirror/state': ^6
@@ -358,234 +358,375 @@ packages:
       '@codemirror/state': 6.5.2
       '@codemirror/view': 6.37.2
       '@floating-ui/dom': 1.7.1
-      '@milkdown/core': 7.19.1
-      '@milkdown/ctx': 7.19.1
-      '@milkdown/exception': 7.19.1
-      '@milkdown/plugin-tooltip': 7.19.1
-      '@milkdown/preset-commonmark': 7.19.1
-      '@milkdown/preset-gfm': 7.19.1
-      '@milkdown/prose': 7.19.1
-      '@milkdown/transformer': 7.19.1
-      '@milkdown/utils': 7.19.1
+      '@milkdown/core': 8.0.0
+      '@milkdown/ctx': 8.0.0
+      '@milkdown/exception': 8.0.0
+      '@milkdown/plugin-diff': 8.0.0
+      '@milkdown/plugin-tooltip': 8.0.0
+      '@milkdown/preset-commonmark': 8.0.0(micromark@4.0.2)
+      '@milkdown/preset-gfm': 8.0.0(micromark@4.0.2)
+      '@milkdown/prose': 8.0.0
+      '@milkdown/transformer': 8.0.0
+      '@milkdown/utils': 8.0.0
       '@types/lodash-es': 4.17.12
       clsx: 2.1.1
       dompurify: 3.2.6
       lodash-es: 4.17.21
-      nanoid: 5.1.5
+      nanoid: 6.0.2
       unist-util-visit: 5.0.0
       vue: 3.5.24(typescript@5.8.3)
     transitivePeerDependencies:
+      - '@types/mdast'
+      - micromark
+      - micromark-util-types
       - supports-color
       - typescript
     dev: false
 
-  /@milkdown/core@7.19.1:
-    resolution: {integrity: sha512-ejUgmqpxjpxSTOw/dmVbMx09Qxo8/FBouIc8o9S/S3EKPvfC7nO4gXh7wA49MG0zJfwHWw7l0NGU3ljWQR2JSw==}
+  /@milkdown/core@8.0.0:
+    resolution: {integrity: sha512-QPsrCy1mBjnMyAKpIdq7gxUr63lhvNbwWmMJ8fFbzpUAn6+McJ0lJ8j6H7Ty6y0ya5LhUCKlR8M1ukHUeulMjg==}
     dependencies:
-      '@milkdown/ctx': 7.19.1
-      '@milkdown/exception': 7.19.1
-      '@milkdown/prose': 7.19.1
-      '@milkdown/transformer': 7.19.1
-      remark-parse: 11.0.0
-      remark-stringify: 11.0.0
-      unified: 11.0.5
+      '@milkdown/ctx': 8.0.0
+      '@milkdown/exception': 8.0.0
+      '@milkdown/prose': 8.0.0
+      '@milkdown/transformer': 8.0.0
     transitivePeerDependencies:
       - supports-color
     dev: false
 
-  /@milkdown/ctx@7.19.1:
-    resolution: {integrity: sha512-TMee4Rwfw3snjOPSpceMNLg5KN0XLPPFsneFT6IbH4RDjkpdtCvg7h4LNbBDer2YLlqxHyG+VlcbktKhdxRLlA==}
+  /@milkdown/ctx@8.0.0:
+    resolution: {integrity: sha512-uA7AyShnEQwjeLehynEPOtyysy9qirZKNhrsqtrdA0WyyRcJRBiflOlTUTQoiOeHo0c4e10T7TwO1NLIklexOw==}
     dependencies:
-      '@milkdown/exception': 7.19.1
+      '@milkdown/exception': 8.0.0
     dev: false
 
-  /@milkdown/exception@7.19.1:
-    resolution: {integrity: sha512-rJIDJeVER2gj6AdlpvLupv/fv6pgSB3mzpUZW+jbmkAi8T2Sx68vKWq09Uzxy8v0BOenuG6QSMVdrtsYftGYvg==}
+  /@milkdown/exception@8.0.0:
+    resolution: {integrity: sha512-3CnnTWmybBCXn0F0xup1O9I5E2DM1qClHpUU26YQzPR2N/q5XXP3O7TCXxgzT3EtZKSEhb2/+SaF/JNl2Z8RJg==}
     dev: false
 
-  /@milkdown/kit@7.19.1(@codemirror/language@6.11.1)(@codemirror/state@6.5.2)(@codemirror/view@6.37.2)(typescript@5.8.3):
-    resolution: {integrity: sha512-gXiWsYttpqWIcTECgtBVud2Th6yTKHCVQBJNpeEEJjDAjewQ98rkk4MZTWssk1cnhc3WDHlYDzhPxACs47ffpA==}
+  /@milkdown/kit@8.0.0(@codemirror/language@6.11.1)(@codemirror/state@6.5.2)(@codemirror/view@6.37.2)(micromark@4.0.2)(typescript@5.8.3):
+    resolution: {integrity: sha512-A+JJzqygHHYPyf1ikuUE433hAZCTI9LihahSXss7uVWT7QpDCmtEA196JiUuMdU5shIkYojIeiclG39uOXwEPw==}
+    peerDependencies:
+      y-prosemirror: ^1.2.12
+      y-protocols: ^1.0.5
+      yjs: ^13.5.50
+    peerDependenciesMeta:
+      y-prosemirror:
+        optional: true
+      y-protocols:
+        optional: true
+      yjs:
+        optional: true
     dependencies:
-      '@milkdown/components': 7.19.1(@codemirror/language@6.11.1)(@codemirror/state@6.5.2)(@codemirror/view@6.37.2)(typescript@5.8.3)
-      '@milkdown/core': 7.19.1
-      '@milkdown/ctx': 7.19.1
-      '@milkdown/plugin-block': 7.19.1
-      '@milkdown/plugin-clipboard': 7.19.1
-      '@milkdown/plugin-cursor': 7.19.1
-      '@milkdown/plugin-history': 7.19.1
-      '@milkdown/plugin-indent': 7.19.1
-      '@milkdown/plugin-listener': 7.19.1
-      '@milkdown/plugin-slash': 7.19.1
-      '@milkdown/plugin-tooltip': 7.19.1
-      '@milkdown/plugin-trailing': 7.19.1
-      '@milkdown/plugin-upload': 7.19.1
-      '@milkdown/preset-commonmark': 7.19.1
-      '@milkdown/preset-gfm': 7.19.1
-      '@milkdown/prose': 7.19.1
-      '@milkdown/transformer': 7.19.1
-      '@milkdown/utils': 7.19.1
+      '@milkdown/components': 8.0.0(@codemirror/language@6.11.1)(@codemirror/state@6.5.2)(@codemirror/view@6.37.2)(micromark@4.0.2)(typescript@5.8.3)
+      '@milkdown/core': 8.0.0
+      '@milkdown/ctx': 8.0.0
+      '@milkdown/exception': 8.0.0
+      '@milkdown/plugin-agent': 8.0.0
+      '@milkdown/plugin-block': 8.0.0
+      '@milkdown/plugin-clipboard': 8.0.0
+      '@milkdown/plugin-collab': 8.0.0
+      '@milkdown/plugin-cursor': 8.0.0
+      '@milkdown/plugin-diff': 8.0.0
+      '@milkdown/plugin-emoji': 8.0.0
+      '@milkdown/plugin-frontmatter': 8.0.0(micromark@4.0.2)
+      '@milkdown/plugin-history': 8.0.0
+      '@milkdown/plugin-indent': 8.0.0
+      '@milkdown/plugin-listener': 8.0.0
+      '@milkdown/plugin-mdx': 8.0.0(micromark@4.0.2)
+      '@milkdown/plugin-slash': 8.0.0
+      '@milkdown/plugin-streaming': 8.0.0
+      '@milkdown/plugin-tooltip': 8.0.0
+      '@milkdown/plugin-trailing': 8.0.0
+      '@milkdown/plugin-upload': 8.0.0
+      '@milkdown/preset-commonmark': 8.0.0(micromark@4.0.2)
+      '@milkdown/preset-gfm': 8.0.0(micromark@4.0.2)
+      '@milkdown/prose': 8.0.0
+      '@milkdown/transformer': 8.0.0
+      '@milkdown/utils': 8.0.0
     transitivePeerDependencies:
       - '@codemirror/language'
       - '@codemirror/state'
       - '@codemirror/view'
+      - '@types/mdast'
+      - micromark
+      - micromark-util-types
       - supports-color
       - typescript
     dev: false
 
-  /@milkdown/plugin-block@7.19.1:
-    resolution: {integrity: sha512-VRTlagNvhw0nIuyvlB1Xv176X+JYbeZ3vxlXHwewblBE6D3UTmv2nTrC3Hi/YoNk98Yy9nqi5hvCyZ/o5X9H7A==}
+  /@milkdown/plugin-agent@8.0.0:
+    resolution: {integrity: sha512-f4iYQw96vkl95dNJpGa9srXYQHCFGOe9/3hDoFo3Y8/+wU5mQP0GpJMLXPIehHM5wjz6n2pLY1qkrKs+8+9a1g==}
+    dependencies:
+      '@milkdown/core': 8.0.0
+      '@milkdown/ctx': 8.0.0
+      '@milkdown/exception': 8.0.0
+      '@milkdown/plugin-diff': 8.0.0
+      '@milkdown/prose': 8.0.0
+      '@milkdown/utils': 8.0.0
+    transitivePeerDependencies:
+      - supports-color
+    dev: false
+
+  /@milkdown/plugin-block@8.0.0:
+    resolution: {integrity: sha512-9ELdxOjdKMePbJc2d7ACwLDpP8kPmApMgITsnhECNupgB6wuwwHf8pkZnAhQeapC77SAKIp4hq0/Mivx1egKaA==}
     dependencies:
       '@floating-ui/dom': 1.7.1
-      '@milkdown/core': 7.19.1
-      '@milkdown/ctx': 7.19.1
-      '@milkdown/prose': 7.19.1
-      '@milkdown/utils': 7.19.1
-      '@types/lodash-es': 4.17.12
-      lodash-es: 4.17.21
+      '@milkdown/core': 8.0.0
+      '@milkdown/ctx': 8.0.0
+      '@milkdown/prose': 8.0.0
+      '@milkdown/utils': 8.0.0
     transitivePeerDependencies:
       - supports-color
     dev: false
 
-  /@milkdown/plugin-clipboard@7.19.1:
-    resolution: {integrity: sha512-32AtGWaa9Z+DZT24iWoPJE2oZ7yugCZRCHErmC+1XsUCfdaofrqz7Q4j15ktrYk7GNjsEo+l4Ft+rvICDOifiQ==}
+  /@milkdown/plugin-clipboard@8.0.0:
+    resolution: {integrity: sha512-odg/wE1apZlo+R6wxlgsKVHAMCQEz48K2yTnEqrRNsxqfgx+8M9hy0eSfhn7aVv+7VUajhXy15+jxRGnsELsXg==}
     dependencies:
-      '@milkdown/core': 7.19.1
-      '@milkdown/ctx': 7.19.1
-      '@milkdown/prose': 7.19.1
-      '@milkdown/utils': 7.19.1
+      '@milkdown/core': 8.0.0
+      '@milkdown/ctx': 8.0.0
+      '@milkdown/prose': 8.0.0
+      '@milkdown/utils': 8.0.0
     transitivePeerDependencies:
       - supports-color
     dev: false
 
-  /@milkdown/plugin-cursor@7.19.1:
-    resolution: {integrity: sha512-8xJRElv2p/YNZe5X8TJRDrlBeFPWsf9IuuyhJEyJZWyM2QtBn2tfrG1k0ovDd6icyWEoppO38DEdws/NXSIfjw==}
+  /@milkdown/plugin-collab@8.0.0:
+    resolution: {integrity: sha512-2K6tXbYqSm2SMZztOoqnD2Cl9e1FSv72JUFY4IqBG9OMjN3TNt/Ethi5pXvJg7V635wNqzErHfD0lwfDLitf4w==}
+    peerDependencies:
+      y-prosemirror: ^1.2.12
+      y-protocols: ^1.0.5
+      yjs: ^13.5.50
+    peerDependenciesMeta:
+      y-prosemirror:
+        optional: true
+      y-protocols:
+        optional: true
+      yjs:
+        optional: true
     dependencies:
-      '@milkdown/ctx': 7.19.1
-      '@milkdown/prose': 7.19.1
-      '@milkdown/utils': 7.19.1
+      '@milkdown/core': 8.0.0
+      '@milkdown/ctx': 8.0.0
+      '@milkdown/exception': 8.0.0
+      '@milkdown/prose': 8.0.0
+    transitivePeerDependencies:
+      - supports-color
+    dev: false
+
+  /@milkdown/plugin-cursor@8.0.0:
+    resolution: {integrity: sha512-0P1eqDisN8Wtq9i+g2HOG+3sZS0KtNzsUu9yQDAYXmIDTIICBZDQANWKckuj3rLaPPK0x1veeD6IQEOXiOMaCw==}
+    dependencies:
+      '@milkdown/ctx': 8.0.0
+      '@milkdown/prose': 8.0.0
+      '@milkdown/utils': 8.0.0
       prosemirror-drop-indicator: 0.1.2
     transitivePeerDependencies:
       - supports-color
     dev: false
 
-  /@milkdown/plugin-history@7.19.1:
-    resolution: {integrity: sha512-xGb/ZWOXC3gEhGaYh77c+CqHYmqPnG+FHcVXG4C9FTnfy+uVZQHtVGo/dA4u0+5J0rh/p6yF7Q+V7rnCk1fmmg==}
+  /@milkdown/plugin-diff@8.0.0:
+    resolution: {integrity: sha512-hw5JSVjFK2qprNCr+d1marek1jz8gRw+UNbPrgX7K+fXDseiX9OooEK33e7xapLpFsyUYzyYkv8mvFmv7d5QlQ==}
     dependencies:
-      '@milkdown/core': 7.19.1
-      '@milkdown/ctx': 7.19.1
-      '@milkdown/prose': 7.19.1
-      '@milkdown/utils': 7.19.1
+      '@milkdown/core': 8.0.0
+      '@milkdown/ctx': 8.0.0
+      '@milkdown/prose': 8.0.0
+      '@milkdown/transformer': 8.0.0
+      '@milkdown/utils': 8.0.0
     transitivePeerDependencies:
       - supports-color
     dev: false
 
-  /@milkdown/plugin-indent@7.19.1:
-    resolution: {integrity: sha512-RAkDiiXIe9UsZ3zo0rTiieFgi/NcbUYsbs4zJgMB7EbUfLRDZ+mQE18OGDDguAzpz6vM6MWv/s/aG4Q1mj6fzQ==}
+  /@milkdown/plugin-emoji@8.0.0:
+    resolution: {integrity: sha512-kacG2wsAYMZy400MExYQ5nONI5XXE8rC86tKH2EUcYPis4Td5mc9/or4bt6iHv7a6fJCUVENIFZOAUV9PeQ+mw==}
     dependencies:
-      '@milkdown/ctx': 7.19.1
-      '@milkdown/prose': 7.19.1
-      '@milkdown/utils': 7.19.1
+      '@milkdown/core': 8.0.0
+      '@milkdown/ctx': 8.0.0
+      '@milkdown/prose': 8.0.0
+      '@milkdown/transformer': 8.0.0
+      '@milkdown/utils': 8.0.0
+      gemoji: 8.1.0
+      remark-gemoji: 8.0.0
     transitivePeerDependencies:
       - supports-color
     dev: false
 
-  /@milkdown/plugin-listener@7.19.1:
-    resolution: {integrity: sha512-2TNEIzD9yZgbi5lliQm0xX5qwIBXa5NqH3dRfLQUVg/mlN1NJ1FTAGi6QN47skKl5+lnpN4ytOeqJLTCfyguPg==}
+  /@milkdown/plugin-frontmatter@8.0.0(micromark@4.0.2):
+    resolution: {integrity: sha512-2ATIDvpC3eewXCqWPYdjtkIXpZ3n7RKqbiMIs7q90pmEllS8JFAgZRLdRS/NNugmwRj7DKIwaEsNcjUwRBBVGQ==}
     dependencies:
-      '@milkdown/core': 7.19.1
-      '@milkdown/ctx': 7.19.1
-      '@milkdown/prose': 7.19.1
+      '@milkdown/core': 8.0.0
+      '@milkdown/ctx': 8.0.0
+      '@milkdown/preset-commonmark': 8.0.0(micromark@4.0.2)
+      '@milkdown/prose': 8.0.0
+      '@milkdown/transformer': 8.0.0
+      '@milkdown/utils': 8.0.0
+      micromark-extension-frontmatter: 2.0.0
+      remark-frontmatter: 5.0.0
+    transitivePeerDependencies:
+      - '@types/mdast'
+      - micromark
+      - micromark-util-types
+      - supports-color
+    dev: false
+
+  /@milkdown/plugin-history@8.0.0:
+    resolution: {integrity: sha512-kIAC+bVQ6XEjyAVNAL6bpxCZEoGK1+yCH+2hCjsXle+ARyb+imSxAAY1ycSny18bIEDOPWub7QDHjvkzfLFRBQ==}
+    dependencies:
+      '@milkdown/core': 8.0.0
+      '@milkdown/ctx': 8.0.0
+      '@milkdown/prose': 8.0.0
+      '@milkdown/utils': 8.0.0
+    transitivePeerDependencies:
+      - supports-color
+    dev: false
+
+  /@milkdown/plugin-indent@8.0.0:
+    resolution: {integrity: sha512-8xV2K/Ukc7ND0bdqrT/8/NPzYFHyTcg28mnBuEhmcCIBrOKaba5SeykyjDZ84qTPj3LxAiFapN6hb4LqMK42wg==}
+    dependencies:
+      '@milkdown/ctx': 8.0.0
+      '@milkdown/prose': 8.0.0
+      '@milkdown/utils': 8.0.0
+    transitivePeerDependencies:
+      - supports-color
+    dev: false
+
+  /@milkdown/plugin-listener@8.0.0:
+    resolution: {integrity: sha512-x8JFDMNm18QBQYkbmByYS+LrC0L49u9XreEABobPEARKgRG5wIF5qvIk71ljdQORLO/j+WPKvNQc4Vgxn8exHg==}
+    dependencies:
+      '@milkdown/core': 8.0.0
+      '@milkdown/ctx': 8.0.0
+      '@milkdown/prose': 8.0.0
       '@types/lodash-es': 4.17.12
       lodash-es: 4.17.21
     transitivePeerDependencies:
       - supports-color
     dev: false
 
-  /@milkdown/plugin-slash@7.19.1:
-    resolution: {integrity: sha512-F2bX87k1VngnTf5EasQJ0iZRzVW2cJl8D//IG/cQKnsoTutYVf0ZFY9egZ4rqU55r/9rl2qPZ2ymRGyB+lCUNw==}
+  /@milkdown/plugin-mdx@8.0.0(micromark@4.0.2):
+    resolution: {integrity: sha512-r3o4n/NgCsM9Jvioq7o0GYmBTG4n2FusnNgElw7iwqIDyeZVzf6GwsGfs9cxXopfQ3bmYOGIMaA8Xx5bLSFR2w==}
+    dependencies:
+      '@milkdown/core': 8.0.0
+      '@milkdown/ctx': 8.0.0
+      '@milkdown/preset-commonmark': 8.0.0(micromark@4.0.2)
+      '@milkdown/prose': 8.0.0
+      '@milkdown/transformer': 8.0.0
+      '@milkdown/utils': 8.0.0
+      remark-mdx: 3.2.0
+      unist-util-visit-parents: 6.0.1
+    transitivePeerDependencies:
+      - '@types/mdast'
+      - micromark
+      - micromark-util-types
+      - supports-color
+    dev: false
+
+  /@milkdown/plugin-slash@8.0.0:
+    resolution: {integrity: sha512-mThSzMEl+6yiIoK7cwmncisi6RQYqEyYELuwHvh1Qyrz2COFYWqj2RkbOuylL9odfEWwJw4GKnQ3NozqGzfl9Q==}
     dependencies:
       '@floating-ui/dom': 1.7.1
-      '@milkdown/ctx': 7.19.1
-      '@milkdown/prose': 7.19.1
-      '@milkdown/utils': 7.19.1
+      '@milkdown/ctx': 8.0.0
+      '@milkdown/prose': 8.0.0
+      '@milkdown/utils': 8.0.0
       '@types/lodash-es': 4.17.12
       lodash-es: 4.17.21
     transitivePeerDependencies:
       - supports-color
     dev: false
 
-  /@milkdown/plugin-tooltip@7.19.1:
-    resolution: {integrity: sha512-rU5hE+EkNj4RjH7CsRyGrc6iqqb5YVnozhxVvEpA2b9arVr+fH1taouzprq/E4sZVbGasS5uUkJH+yqsFn+Hkw==}
+  /@milkdown/plugin-streaming@8.0.0:
+    resolution: {integrity: sha512-DXMzYs83vxMQQPqiAZ2PPr5oOdx0nxFGMaI603TCbRqDxPAVgvTbpNeX0ipD1Jw5tO5Q/ahUjuX9JsQdNhyg/Q==}
+    dependencies:
+      '@milkdown/core': 8.0.0
+      '@milkdown/ctx': 8.0.0
+      '@milkdown/plugin-diff': 8.0.0
+      '@milkdown/prose': 8.0.0
+      '@milkdown/utils': 8.0.0
+    transitivePeerDependencies:
+      - supports-color
+    dev: false
+
+  /@milkdown/plugin-tooltip@8.0.0:
+    resolution: {integrity: sha512-lzYZTEAHJetEijm7FT89q5aNlNQfoRy17REscbS3KUpdvnK3FbdLF3FE2UJeAccD+wVrv1+nM2e3LtMoAu1KNw==}
     dependencies:
       '@floating-ui/dom': 1.7.1
-      '@milkdown/ctx': 7.19.1
-      '@milkdown/prose': 7.19.1
-      '@milkdown/utils': 7.19.1
+      '@milkdown/ctx': 8.0.0
+      '@milkdown/prose': 8.0.0
+      '@milkdown/utils': 8.0.0
       '@types/lodash-es': 4.17.12
       lodash-es: 4.17.21
     transitivePeerDependencies:
       - supports-color
     dev: false
 
-  /@milkdown/plugin-trailing@7.19.1:
-    resolution: {integrity: sha512-1tJqWJSLCPZlv1P9CEpgGlnn/0jnmXxUbHjVFn2t5fq7x3bv/waVRIyzKXa8wtqD+9b6+a1Q9arxBD4AL9LTqQ==}
+  /@milkdown/plugin-trailing@8.0.0:
+    resolution: {integrity: sha512-DpB9oqS2aFkSqgADrgWya80KKA2g5H7HQR4IAa/fkNUbFFuRej1x8QJ3ppCIn9lGxOqu3A0zzbD39Qr7brXaSQ==}
     dependencies:
-      '@milkdown/ctx': 7.19.1
-      '@milkdown/prose': 7.19.1
-      '@milkdown/utils': 7.19.1
+      '@milkdown/core': 8.0.0
+      '@milkdown/ctx': 8.0.0
+      '@milkdown/prose': 8.0.0
+      '@milkdown/utils': 8.0.0
     transitivePeerDependencies:
       - supports-color
     dev: false
 
-  /@milkdown/plugin-upload@7.19.1:
-    resolution: {integrity: sha512-TJoxd0vuIHGM25aoR6r4VGxsTQacukXL6KBjDlPCp9mU17bBftp1CKACMm8YmeeuyEBUIdBdWkKZgQhgmbJ/YA==}
+  /@milkdown/plugin-upload@8.0.0:
+    resolution: {integrity: sha512-3e0rwLSxtP7HNH6EsoYcBE7Yg6so/FFcMvKGMX5jjB5XpXqhtLVk623XJ6TL72ItaRXypNdcNdB5juiv+HDy7g==}
     dependencies:
-      '@milkdown/core': 7.19.1
-      '@milkdown/ctx': 7.19.1
-      '@milkdown/exception': 7.19.1
-      '@milkdown/prose': 7.19.1
-      '@milkdown/utils': 7.19.1
+      '@milkdown/core': 8.0.0
+      '@milkdown/ctx': 8.0.0
+      '@milkdown/exception': 8.0.0
+      '@milkdown/prose': 8.0.0
+      '@milkdown/utils': 8.0.0
     transitivePeerDependencies:
       - supports-color
     dev: false
 
-  /@milkdown/preset-commonmark@7.19.1:
-    resolution: {integrity: sha512-7X7RBlcII0AmagYBDGI8BGakTXDWCzxIJVYC4BxfJIg0w+2lYMN0F924vg5Hp6E6ZOuR3A2aEyiwJ1I8ttEHCQ==}
+  /@milkdown/preset-commonmark@8.0.0(micromark@4.0.2):
+    resolution: {integrity: sha512-AncwmHM3FaFyNUyoPRWZWIDLrmj3M0xvk5nUvR26zav2PFS1YQR6iVMosKvV3VOJbdZbWj2kLxc242J8JIuNdw==}
     dependencies:
-      '@milkdown/core': 7.19.1
-      '@milkdown/ctx': 7.19.1
-      '@milkdown/exception': 7.19.1
-      '@milkdown/prose': 7.19.1
-      '@milkdown/transformer': 7.19.1
-      '@milkdown/utils': 7.19.1
+      '@milkdown/core': 8.0.0
+      '@milkdown/ctx': 8.0.0
+      '@milkdown/exception': 8.0.0
+      '@milkdown/prose': 8.0.0
+      '@milkdown/transformer': 8.0.0
+      '@milkdown/utils': 8.0.0
+      mdast-util-from-markdown: 2.0.2
+      mdast-util-to-markdown: 2.2.6
+      mdast-util-to-markdown-cjk-friendly: 1.0.4(mdast-util-to-markdown@2.2.6)
+      micromark-extension-cjk-friendly: 2.0.4(micromark@4.0.2)
       remark-inline-links: 7.0.0
       unist-util-visit: 5.0.0
       unist-util-visit-parents: 6.0.1
     transitivePeerDependencies:
+      - '@types/mdast'
+      - micromark
+      - micromark-util-types
       - supports-color
     dev: false
 
-  /@milkdown/preset-gfm@7.19.1:
-    resolution: {integrity: sha512-GhigiYE1owuAjzcee4QaZraBWhGFayhERL424jr2QAC5zHTRsfeb/kxhZ8NgZ8eC2385impmN6JEr4eogQpjIw==}
+  /@milkdown/preset-gfm@8.0.0(micromark@4.0.2):
+    resolution: {integrity: sha512-OEo+9oIoq5yHMqNT5iOpUWX2//qqbRacBbpile4YSh+zcekGimkrYk1HFdQ3Oj5UVGyOGA4qg4h+r1uyosH89w==}
     dependencies:
-      '@milkdown/core': 7.19.1
-      '@milkdown/ctx': 7.19.1
-      '@milkdown/exception': 7.19.1
-      '@milkdown/preset-commonmark': 7.19.1
-      '@milkdown/prose': 7.19.1
-      '@milkdown/transformer': 7.19.1
-      '@milkdown/utils': 7.19.1
+      '@milkdown/core': 8.0.0
+      '@milkdown/ctx': 8.0.0
+      '@milkdown/exception': 8.0.0
+      '@milkdown/preset-commonmark': 8.0.0(micromark@4.0.2)
+      '@milkdown/prose': 8.0.0
+      '@milkdown/transformer': 8.0.0
+      '@milkdown/utils': 8.0.0
       prosemirror-safari-ime-span: 1.0.2
       remark-gfm: 4.0.1
     transitivePeerDependencies:
+      - '@types/mdast'
+      - micromark
+      - micromark-util-types
       - supports-color
     dev: false
 
-  /@milkdown/prose@7.19.1:
-    resolution: {integrity: sha512-Yc76/T+cy2nzjpaQjDRbrcUq69DARouT7MjCP9rQjr55PoQQduZ7GF1QZpAprB5SQya0EM3HFL1PEgjpWl98LQ==}
+  /@milkdown/prose@8.0.0:
+    resolution: {integrity: sha512-ipB59m4PfzesHdpjLCTZQF1UFhbwf/jRAG+Kon0UI+w4ViehA9lXC8u8LSbiR5KzMrtIujhOqR3bAMAoiDke7A==}
     dependencies:
-      '@milkdown/exception': 7.19.1
-      prosemirror-changeset: 2.3.1
+      '@milkdown/exception': 8.0.0
+      prosemirror-changeset: 2.5.1
       prosemirror-commands: 1.7.1
       prosemirror-dropcursor: 1.8.2
       prosemirror-gapcursor: 1.4.0
@@ -600,37 +741,41 @@ packages:
       prosemirror-view: 1.41.3
     dev: false
 
-  /@milkdown/theme-nord@7.19.1:
-    resolution: {integrity: sha512-tVFP3BaPf9xs6Tdh0pTj3TxIPlZeoOGRwJQ1lyw15jUYV8zfkJXj1Dio6aQGczEp80KVQDXDRExilcSjNCLXvA==}
+  /@milkdown/theme-nord@8.0.0:
+    resolution: {integrity: sha512-/07xYTZrM17VauLm16l1nOqlRvs8X+MpvFqcMp97Q1M+DIRz64MEkzkrII19RPIoosw6OZ7UAlZg6oLv1R07Ng==}
     dependencies:
-      '@milkdown/core': 7.19.1
-      '@milkdown/ctx': 7.19.1
-      '@milkdown/prose': 7.19.1
+      '@milkdown/core': 8.0.0
+      '@milkdown/ctx': 8.0.0
+      '@milkdown/prose': 8.0.0
       clsx: 2.1.1
     transitivePeerDependencies:
       - supports-color
     dev: false
 
-  /@milkdown/transformer@7.19.1:
-    resolution: {integrity: sha512-Gezu8Ds7/3HPw6Wi7VWcYuTJCzceFx+9l2TgDNiacWe0WNqVuVc/PWoBfZu1j9x4fVrGYSKBlHBErJMGqPceJQ==}
+  /@milkdown/transformer@8.0.0:
+    resolution: {integrity: sha512-rZT5+RUMg2/ux5YxKPsSbudVyTpQa2t6p9S7POaBL0eOCfa1ECxoWpJBqlnnw5lrYFoU6fY0N8Y6UUIuYQ4WMg==}
     dependencies:
-      '@milkdown/exception': 7.19.1
-      '@milkdown/prose': 7.19.1
+      '@milkdown/exception': 8.0.0
+      '@milkdown/prose': 8.0.0
+      mdast-util-phrasing: 4.1.0
+      mdast-util-to-markdown: 2.1.2
       remark: 15.0.1
+      remark-parse: 11.0.0
+      remark-stringify: 11.0.0
       unified: 11.0.5
     transitivePeerDependencies:
       - supports-color
     dev: false
 
-  /@milkdown/utils@7.19.1:
-    resolution: {integrity: sha512-OXstf0rIUfPStze9SdBK+4fJPhXL2EZnv6R5H10vxbdqWRAdtKB/uqIZnHePNww49Lz5+ClCdVybtoZ1vvZWaA==}
+  /@milkdown/utils@8.0.0:
+    resolution: {integrity: sha512-4WW5HqEo90lLe/vRZwjt9c2Q0VKxKlGMrsflwcoGJjzOo3MtWmjLyRyE3UePmlB9yqd/fZQyPpvBpMqqwgl5Fg==}
     dependencies:
-      '@milkdown/core': 7.19.1
-      '@milkdown/ctx': 7.19.1
-      '@milkdown/exception': 7.19.1
-      '@milkdown/prose': 7.19.1
-      '@milkdown/transformer': 7.19.1
-      nanoid: 5.1.5
+      '@milkdown/core': 8.0.0
+      '@milkdown/ctx': 8.0.0
+      '@milkdown/exception': 8.0.0
+      '@milkdown/prose': 8.0.0
+      '@milkdown/transformer': 8.0.0
+      nanoid: 6.0.2
     transitivePeerDependencies:
       - supports-color
     dev: false
@@ -809,8 +954,20 @@ packages:
       '@types/ms': 2.1.0
     dev: false
 
+  /@types/estree-jsx@1.0.5:
+    resolution: {integrity: sha512-52CcUVNFyfb1A2ALocQw/Dd1BQFNmSdkuC3BkZ6iqhdMfQz7JWOFRuJFloOzjk+6WijU56m9oKXFAXc7o3Towg==}
+    dependencies:
+      '@types/estree': 1.0.7
+    dev: false
+
   /@types/estree@1.0.7:
     resolution: {integrity: sha512-w28IoSUCJpidD/TGviZwwMJckNESJZXFu7NBZ5YJ4mEUnNraUn9Pm8HSZm/jDF1pDWYKspWE7oVphigUPRakIQ==}
+    dev: false
+
+  /@types/hast@3.0.5:
+    resolution: {integrity: sha512-rp/ezSWaD1m44dPKICGhiskI13nVr7qTloFwDa/IYkhhf5nzwP+zIQcIJh3WIFSBOy/H1PzB40jPjMDksN4F+g==}
+    dependencies:
+      '@types/unist': 3.0.3
     dev: false
 
   /@types/lodash-es@4.17.12:
@@ -919,6 +1076,20 @@ packages:
 
   /@vue/shared@3.5.24:
     resolution: {integrity: sha512-9cwHL2EsJBdi8NY22pngYYWzkTDhld6fAD6jlaeloNGciNSJL6bLpbxVgXl96X00Jtc6YWQv96YA/0sxex/k1A==}
+    dev: false
+
+  /acorn-jsx@5.3.2(acorn@8.19.2):
+    resolution: {integrity: sha512-rq9s+JNhf0IChjtDXxllJ7g41oZk5SlXtp0LHwyA5cejwn7vKmKp4pPri6YEePv2PU65sAsegbXtIinmDFDXgQ==}
+    peerDependencies:
+      acorn: ^6.0.0 || ^7.0.0 || ^8.0.0
+    dependencies:
+      acorn: 8.19.2
+    dev: false
+
+  /acorn@8.19.2:
+    resolution: {integrity: sha512-UlXz1bm+5jr58+6wbIbp2doUeFW8j+aQzLQjdP5o3jymYJ4GzQcYgqEKrMXG+4GSaQ3UB6pF6TmtxQwLmLq6gA==}
+    engines: {node: '>=0.4.0'}
+    hasBin: true
     dev: false
 
   /bail@2.0.2:
@@ -1036,12 +1207,29 @@ packages:
     engines: {node: '>=12'}
     dev: false
 
+  /estree-util-is-identifier-name@3.0.0:
+    resolution: {integrity: sha512-hFtqIDZTIUZ9BXLb8y4pYGyk6+wekIivNVTcmvk8NoOh+VeRn5y6cEHzbURrWbfp1fIqdVipilzj+lfaadNZmg==}
+    dev: false
+
+  /estree-util-visit@2.0.0:
+    resolution: {integrity: sha512-m5KgiH85xAhhW8Wta0vShLcUvOsh3LLPI2YVwcbio1l7E09NTLL1EyMZFM1OyWowoH0skScNbhOPl4kcBgzTww==}
+    dependencies:
+      '@types/estree-jsx': 1.0.5
+      '@types/unist': 3.0.3
+    dev: false
+
   /estree-walker@2.0.2:
     resolution: {integrity: sha512-Rfkk/Mp/DL7JVje3u18FxFujQlTNR2q6QfMSMB7AvCBx91NGj/ba3kCfza0f6dVDbw7YlRf/nDrn7pQrCCyQ/w==}
     dev: false
 
   /extend@3.0.2:
     resolution: {integrity: sha512-fjquC59cD7CyW6urNXK0FBufkZcoiGG80wTuPujX590cB5Ttln20E2UB4S/WARVqhXffZl2LNgS+gQdPIIim/g==}
+    dev: false
+
+  /fault@2.0.1:
+    resolution: {integrity: sha512-WtySTkS4OKev5JtpHXnib4Gxiurzh5NCGvWrFaZ34m6JehfTUhKZvn9njTfw48t6JumVQOmrKqpmGcdwxnhqBQ==}
+    dependencies:
+      format: 0.2.2
     dev: false
 
   /fdir@6.4.6(picomatch@4.0.2):
@@ -1055,6 +1243,11 @@ packages:
       picomatch: 4.0.2
     dev: false
 
+  /format@0.2.2:
+    resolution: {integrity: sha512-wzsgA6WOq+09wrU1tsJ09udeR/YZRaeArL9e1wPbFg3GG2yDnC2ldKpxs4xunpFF9DgqCqOIra3bc1HWrJ37Ww==}
+    engines: {node: '>=0.4.x'}
+    dev: false
+
   /fsevents@2.3.3:
     resolution: {integrity: sha512-5xoDfX+fL7faATnagmWPpbFtwh/R77WmMMqqHGS65C3vvB0YHrgF+B1YmZ3441tMj5n63k0212XNoJwzlhffQw==}
     engines: {node: ^8.16.0 || ^10.6.0 || >=11.0.0}
@@ -1062,6 +1255,15 @@ packages:
     requiresBuild: true
     dev: false
     optional: true
+
+  /gemoji@8.1.0:
+    resolution: {integrity: sha512-HA4Gx59dw2+tn+UAa7XEV4ufUKI4fH1KgcbenVA9YKSj1QJTT0xh5Mwv5HMFNN3l2OtUe3ZIfuRwSyZS5pLIWw==}
+    dev: false
+
+  /get-east-asian-width@1.7.0:
+    resolution: {integrity: sha512-XjH1AECxf0giL2V1aU8vKyRR2ppRUb5c0EvT7zuJTokQ74bNo52zOtghqdWIqrhUD79fo3x0WfKZdOqxF6LG1Q==}
+    engines: {node: '>=18'}
+    dev: false
 
   /is-alphabetical@2.0.1:
     resolution: {integrity: sha512-FWyyY60MeTNyeSRpkM2Iry0G9hpr7/9kD40mD/cGQEuilcZYS4okz8SN2Q6rLCJ8gbCt6fN+rC+6tMGS99LaxQ==}
@@ -1157,6 +1359,19 @@ packages:
       - supports-color
     dev: false
 
+  /mdast-util-frontmatter@2.0.1:
+    resolution: {integrity: sha512-LRqI9+wdgC25P0URIJY9vwocIzCcksduHQ9OF2joxQoyTNVduwLAFUzjoopuRJbJAReaKrNQKAZKL3uCMugWJA==}
+    dependencies:
+      '@types/mdast': 4.0.4
+      devlop: 1.1.0
+      escape-string-regexp: 5.0.0
+      mdast-util-from-markdown: 2.0.2
+      mdast-util-to-markdown: 2.1.2
+      micromark-extension-frontmatter: 2.0.0
+    transitivePeerDependencies:
+      - supports-color
+    dev: false
+
   /mdast-util-gfm-autolink-literal@2.0.1:
     resolution: {integrity: sha512-5HVP2MKaP6L+G6YaxPNjuL0BPrq9orG3TsrZ9YXbA3vDw/ACI4MEsnoDpn6ZNm7GnZgtAcONJyPhOP8tNJQavQ==}
     dependencies:
@@ -1226,11 +1441,87 @@ packages:
       - supports-color
     dev: false
 
+  /mdast-util-mdx-expression@2.0.1:
+    resolution: {integrity: sha512-J6f+9hUp+ldTZqKRSg7Vw5V6MqjATc+3E4gf3CFNcuZNWD8XdyI6zQ8GqH7f8169MM6P7hMBRDVGnn7oHB9kXQ==}
+    dependencies:
+      '@types/estree-jsx': 1.0.5
+      '@types/hast': 3.0.5
+      '@types/mdast': 4.0.4
+      devlop: 1.1.0
+      mdast-util-from-markdown: 2.0.2
+      mdast-util-to-markdown: 2.1.2
+    transitivePeerDependencies:
+      - supports-color
+    dev: false
+
+  /mdast-util-mdx-jsx@3.2.2:
+    resolution: {integrity: sha512-/0FHaZMv2fSjIL3z/NYmXnQTSdzYyamPpI1BXpSCngTUqpSvMNIlERa26ABz+Z6UFQbrh3I5Yhzp448WZsPfMA==}
+    dependencies:
+      '@types/estree-jsx': 1.0.5
+      '@types/hast': 3.0.5
+      '@types/mdast': 4.0.4
+      '@types/unist': 3.0.3
+      ccount: 2.0.1
+      devlop: 1.1.0
+      mdast-util-from-markdown: 2.0.2
+      mdast-util-to-markdown: 2.1.2
+      parse-entities: 4.0.2
+      stringify-entities: 4.0.4
+      unist-util-stringify-position: 4.0.0
+      vfile-message: 4.0.2
+    transitivePeerDependencies:
+      - supports-color
+    dev: false
+
+  /mdast-util-mdx@3.0.0:
+    resolution: {integrity: sha512-JfbYLAW7XnYTTbUsmpu0kdBUVe+yKVJZBItEjwyYJiDJuZ9w4eeaqks4HQO+R7objWgS2ymV60GYpI14Ug554w==}
+    dependencies:
+      mdast-util-from-markdown: 2.0.2
+      mdast-util-mdx-expression: 2.0.1
+      mdast-util-mdx-jsx: 3.2.2
+      mdast-util-mdxjs-esm: 2.0.1
+      mdast-util-to-markdown: 2.1.2
+    transitivePeerDependencies:
+      - supports-color
+    dev: false
+
+  /mdast-util-mdxjs-esm@2.0.1:
+    resolution: {integrity: sha512-EcmOpxsZ96CvlP03NghtH1EsLtr0n9Tm4lPUJUBccV9RwUOneqSycg19n5HGzCf+10LozMRSObtVr3ee1WoHtg==}
+    dependencies:
+      '@types/estree-jsx': 1.0.5
+      '@types/hast': 3.0.5
+      '@types/mdast': 4.0.4
+      devlop: 1.1.0
+      mdast-util-from-markdown: 2.0.2
+      mdast-util-to-markdown: 2.1.2
+    transitivePeerDependencies:
+      - supports-color
+    dev: false
+
   /mdast-util-phrasing@4.1.0:
     resolution: {integrity: sha512-TqICwyvJJpBwvGAMZjj4J2n0X8QWp21b9l0o7eXyVJ25YNWYbJDVIyD1bZXE6WtV6RmKJVYmQAKWa0zWOABz2w==}
     dependencies:
       '@types/mdast': 4.0.4
       unist-util-is: 6.0.0
+    dev: false
+
+  /mdast-util-to-markdown-cjk-friendly@1.0.4(mdast-util-to-markdown@2.2.6):
+    resolution: {integrity: sha512-k/nhXeb9cZev+rmm4F4QYY9/99AC7BMTB0Zc0vWM9Ch5lY1sXcX0gsv2l5ys+KUGswHyUf+AkUjVCQgcrCUlug==}
+    engines: {node: '>=18'}
+    peerDependencies:
+      '@types/mdast': '*'
+      mdast-util-to-markdown: ^2.1.3
+    peerDependenciesMeta:
+      '@types/mdast':
+        optional: true
+    dependencies:
+      mdast-util-to-markdown: 2.2.6
+      micromark-extension-cjk-friendly-util: 3.0.2
+      micromark-util-character: 2.1.1
+      micromark-util-classify-character: 2.0.1
+      micromark-util-html-tag-name: 2.0.1
+    transitivePeerDependencies:
+      - micromark-util-types
     dev: false
 
   /mdast-util-to-markdown@2.1.2:
@@ -1243,6 +1534,22 @@ packages:
       mdast-util-to-string: 4.0.0
       micromark-util-classify-character: 2.0.1
       micromark-util-decode-string: 2.0.1
+      unist-util-visit: 5.0.0
+      zwitch: 2.0.4
+    dev: false
+
+  /mdast-util-to-markdown@2.2.6:
+    resolution: {integrity: sha512-GDbyC4afP2aT/HEji0xCZw2EC3rx38tYMXPPM9nMPEVd9VF1876GjqxxIgne6IwrmywDRbMv4p1+uBNrmmAROA==}
+    dependencies:
+      '@types/mdast': 4.0.4
+      '@types/unist': 3.0.3
+      longest-streak: 3.1.0
+      mdast-util-phrasing: 4.1.0
+      mdast-util-to-string: 4.0.0
+      micromark-util-character: 2.1.1
+      micromark-util-classify-character: 2.0.1
+      micromark-util-decode-string: 2.0.1
+      micromark-util-html-tag-name: 2.0.1
       unist-util-visit: 5.0.0
       zwitch: 2.0.4
     dev: false
@@ -1274,6 +1581,38 @@ packages:
       micromark-util-types: 2.0.2
     dev: false
 
+  /micromark-extension-cjk-friendly-util@3.0.2:
+    resolution: {integrity: sha512-GF0JkMC+C4xptOjA9Gat+Aoik7tfPU6uUnqWEnXzyrEJh8jg9meo+hcerMe7Q10zIU29YHzopIs4Q0MgpeUgPg==}
+    engines: {node: '>=18'}
+    peerDependencies:
+      micromark-util-types: '*'
+    peerDependenciesMeta:
+      micromark-util-types:
+        optional: true
+    dependencies:
+      get-east-asian-width: 1.7.0
+      micromark-util-character: 2.1.1
+      micromark-util-symbol: 2.0.1
+    dev: false
+
+  /micromark-extension-cjk-friendly@2.0.4(micromark@4.0.2):
+    resolution: {integrity: sha512-yPqIkFZeD4Pz2Gf18jatZIjSn1nzZGjBCKe76GUcV6CqUdGyE3odDpLGxMQJimXapGepffE4lbEhQaC4UPZ6EQ==}
+    engines: {node: '>=18'}
+    peerDependencies:
+      micromark: ^4.0.0
+      micromark-util-types: ^2.0.0
+    peerDependenciesMeta:
+      micromark-util-types:
+        optional: true
+    dependencies:
+      devlop: 1.1.0
+      micromark: 4.0.2
+      micromark-extension-cjk-friendly-util: 3.0.2
+      micromark-util-chunked: 2.0.1
+      micromark-util-resolve-all: 2.0.1
+      micromark-util-symbol: 2.0.1
+    dev: false
+
   /micromark-extension-directive@4.0.0:
     resolution: {integrity: sha512-/C2nqVmXXmiseSSuCdItCMho7ybwwop6RrrRPk0KbOHW21JKoCldC+8rFOaundDoRBUWBnJJcxeA/Kvi34WQXg==}
     dependencies:
@@ -1284,6 +1623,15 @@ packages:
       micromark-util-symbol: 2.0.1
       micromark-util-types: 2.0.2
       parse-entities: 4.0.2
+    dev: false
+
+  /micromark-extension-frontmatter@2.0.0:
+    resolution: {integrity: sha512-C4AkuM3dA58cgZha7zVnuVxBhDsbttIMiytjgsM2XbHAB2faRVaHRle40558FBN+DJcrLNCoqG5mlrpdU4cRtg==}
+    dependencies:
+      fault: 2.0.1
+      micromark-util-character: 2.1.1
+      micromark-util-symbol: 2.0.1
+      micromark-util-types: 2.0.2
     dev: false
 
   /micromark-extension-gfm-autolink-literal@2.1.0:
@@ -1358,6 +1706,67 @@ packages:
       micromark-util-types: 2.0.2
     dev: false
 
+  /micromark-extension-mdx-expression@3.0.1:
+    resolution: {integrity: sha512-dD/ADLJ1AeMvSAKBwO22zG22N4ybhe7kFIZ3LsDI0GlsNr2A3KYxb0LdC1u5rj4Nw+CHKY0RVdnHX8vj8ejm4Q==}
+    dependencies:
+      '@types/estree': 1.0.7
+      devlop: 1.1.0
+      micromark-factory-mdx-expression: 2.0.3
+      micromark-factory-space: 2.0.1
+      micromark-util-character: 2.1.1
+      micromark-util-events-to-acorn: 2.0.3
+      micromark-util-symbol: 2.0.1
+      micromark-util-types: 2.0.2
+    dev: false
+
+  /micromark-extension-mdx-jsx@3.0.2:
+    resolution: {integrity: sha512-e5+q1DjMh62LZAJOnDraSSbDMvGJ8x3cbjygy2qFEi7HCeUT4BDKCvMozPozcD6WmOt6sVvYDNBKhFSz3kjOVQ==}
+    dependencies:
+      '@types/estree': 1.0.7
+      devlop: 1.1.0
+      estree-util-is-identifier-name: 3.0.0
+      micromark-factory-mdx-expression: 2.0.3
+      micromark-factory-space: 2.0.1
+      micromark-util-character: 2.1.1
+      micromark-util-events-to-acorn: 2.0.3
+      micromark-util-symbol: 2.0.1
+      micromark-util-types: 2.0.2
+      vfile-message: 4.0.2
+    dev: false
+
+  /micromark-extension-mdx-md@2.0.0:
+    resolution: {integrity: sha512-EpAiszsB3blw4Rpba7xTOUptcFeBFi+6PY8VnJ2hhimH+vCQDirWgsMpz7w1XcZE7LVrSAUGb9VJpG9ghlYvYQ==}
+    dependencies:
+      micromark-util-types: 2.0.2
+    dev: false
+
+  /micromark-extension-mdxjs-esm@3.0.0:
+    resolution: {integrity: sha512-DJFl4ZqkErRpq/dAPyeWp15tGrcrrJho1hKK5uBS70BCtfrIFg81sqcTVu3Ta+KD1Tk5vAtBNElWxtAa+m8K9A==}
+    dependencies:
+      '@types/estree': 1.0.7
+      devlop: 1.1.0
+      micromark-core-commonmark: 2.0.3
+      micromark-util-character: 2.1.1
+      micromark-util-events-to-acorn: 2.0.3
+      micromark-util-symbol: 2.0.1
+      micromark-util-types: 2.0.2
+      unist-util-position-from-estree: 2.0.0
+      vfile-message: 4.0.2
+    dev: false
+
+  /micromark-extension-mdxjs@3.0.0:
+    resolution: {integrity: sha512-A873fJfhnJ2siZyUrJ31l34Uqwy4xIFmvPY1oj+Ean5PHcPBYzEsvqvWGaWcfEIr11O5Dlw3p2y0tZWpKHDejQ==}
+    dependencies:
+      acorn: 8.19.2
+      acorn-jsx: 5.3.2(acorn@8.19.2)
+      micromark-extension-mdx-expression: 3.0.1
+      micromark-extension-mdx-jsx: 3.0.2
+      micromark-extension-mdx-md: 2.0.0
+      micromark-extension-mdxjs-esm: 3.0.0
+      micromark-util-combine-extensions: 2.0.1
+      micromark-util-types: 2.0.2
+    dev: false
+
   /micromark-factory-destination@2.0.1:
     resolution: {integrity: sha512-Xe6rDdJlkmbFRExpTOmRj9N3MaWmbAgdpSrBQvCFqhezUn4AHqJHbaEnfbVYYiexVSs//tqOdY/DxhjdCiJnIA==}
     dependencies:
@@ -1373,6 +1782,20 @@ packages:
       micromark-util-character: 2.1.1
       micromark-util-symbol: 2.0.1
       micromark-util-types: 2.0.2
+    dev: false
+
+  /micromark-factory-mdx-expression@2.0.3:
+    resolution: {integrity: sha512-kQnEtA3vzucU2BkrIa8/VaSAsP+EJ3CKOvhMuJgOEGg9KDC6OAY6nSnNDVRiVNRqj7Y4SlSzcStaH/5jge8JdQ==}
+    dependencies:
+      '@types/estree': 1.0.7
+      devlop: 1.1.0
+      micromark-factory-space: 2.0.1
+      micromark-util-character: 2.1.1
+      micromark-util-events-to-acorn: 2.0.3
+      micromark-util-symbol: 2.0.1
+      micromark-util-types: 2.0.2
+      unist-util-position-from-estree: 2.0.0
+      vfile-message: 4.0.2
     dev: false
 
   /micromark-factory-space@2.0.1:
@@ -1445,6 +1868,18 @@ packages:
 
   /micromark-util-encode@2.0.1:
     resolution: {integrity: sha512-c3cVx2y4KqUnwopcO9b/SCdo2O67LwJJ/UyqGfbigahfegL9myoEFoDYZgkT7f36T0bLrM9hZTAaAyH+PCAXjw==}
+    dev: false
+
+  /micromark-util-events-to-acorn@2.0.3:
+    resolution: {integrity: sha512-jmsiEIiZ1n7X1Rr5k8wVExBQCg5jy4UXVADItHmNk1zkwEVhBuIUKRu3fqv+hs4nxLISi2DQGlqIOGiFxgbfHg==}
+    dependencies:
+      '@types/estree': 1.0.7
+      '@types/unist': 3.0.3
+      devlop: 1.1.0
+      estree-util-visit: 2.0.0
+      micromark-util-symbol: 2.0.1
+      micromark-util-types: 2.0.2
+      vfile-message: 4.0.2
     dev: false
 
   /micromark-util-html-tag-name@2.0.1:
@@ -1522,9 +1957,9 @@ packages:
     hasBin: true
     dev: false
 
-  /nanoid@5.1.5:
-    resolution: {integrity: sha512-Ir/+ZpE9fDsNH0hQ3C68uyThDXzYcim2EqcZ8zn8Chtt1iylPT9xXJB0kPCnqzgcEGikO9RxSrh63MsmVCU7Fw==}
-    engines: {node: ^18 || >=20}
+  /nanoid@6.0.2:
+    resolution: {integrity: sha512-hIvVOb9Qr1p/9CNNLOe0OlWvgx/ziTsVwKN/GDSsuArN2K0wDiafP3s0SWmsm7o2BdnyS8Z9Z64NFBUbn6ziBg==}
+    engines: {node: ^22 || ^24 || >=26}
     hasBin: true
     dev: false
 
@@ -1562,8 +1997,8 @@ packages:
       source-map-js: 1.2.1
     dev: false
 
-  /prosemirror-changeset@2.3.1:
-    resolution: {integrity: sha512-j0kORIBm8ayJNl3zQvD1TTPHJX3g042et6y/KQhZhnPrruO8exkTgG8X+NRpj7kIyMMEx74Xb3DyMIBtO0IKkQ==}
+  /prosemirror-changeset@2.5.1:
+    resolution: {integrity: sha512-QsFXLikkQypTLW06j62tH8Yzukw7CbSZJ17CnEuz/9zMDFlCB/riQcXXBHqS6P/ApQ9n91kNcbqd0zjAQFHEkg==}
     dependencies:
       prosemirror-transform: 1.10.5
     dev: false
@@ -1689,6 +2124,25 @@ packages:
       - supports-color
     dev: false
 
+  /remark-frontmatter@5.0.0:
+    resolution: {integrity: sha512-XTFYvNASMe5iPN0719nPrdItC9aU0ssC4v14mH1BCi1u0n1gAocqcujWUrByftZTbLhRtiKRyjYTSIOcr69UVQ==}
+    dependencies:
+      '@types/mdast': 4.0.4
+      mdast-util-frontmatter: 2.0.1
+      micromark-extension-frontmatter: 2.0.0
+      unified: 11.0.5
+    transitivePeerDependencies:
+      - supports-color
+    dev: false
+
+  /remark-gemoji@8.0.0:
+    resolution: {integrity: sha512-/fL9rc72FYwFGtOKcT+QeQdx9Q9t5v4N6KLXSDOTEgaedzK85I9judBqB2eqz+g4b0ERMejlwSOuPK+wket6aA==}
+    dependencies:
+      '@types/mdast': 4.0.4
+      gemoji: 8.1.0
+      mdast-util-find-and-replace: 3.0.2
+    dev: false
+
   /remark-gfm@4.0.1:
     resolution: {integrity: sha512-1quofZ2RQ9EWdeN34S79+KExV1764+wCUGop5CPL1WGdD0ocPpu91lzPGbwWMECpEpd42kJGQwzRfyov9j4yNg==}
     dependencies:
@@ -1708,6 +2162,15 @@ packages:
       '@types/mdast': 4.0.4
       mdast-util-definitions: 6.0.0
       unist-util-visit: 5.0.0
+    dev: false
+
+  /remark-mdx@3.2.0:
+    resolution: {integrity: sha512-FVeitgO1LXuJEzBS5gTloAaXCV4kXAbQbAa4W5jRrP/m1dMBoe9b2WP6NGqT6XGoreFI48/xsfPAaWtCrBYfwA==}
+    dependencies:
+      mdast-util-mdx: 3.0.0
+      micromark-extension-mdxjs: 3.0.0
+    transitivePeerDependencies:
+      - supports-color
     dev: false
 
   /remark-parse@11.0.0:
@@ -1826,6 +2289,12 @@ packages:
 
   /unist-util-is@6.0.0:
     resolution: {integrity: sha512-2qCTHimwdxLfz+YzdGfkqNlH0tLi9xjTnHddPmJwtIG9MGsdbutfTc4P+haPD7l7Cjxf/WZj+we5qfVPvvxfYw==}
+    dependencies:
+      '@types/unist': 3.0.3
+    dev: false
+
+  /unist-util-position-from-estree@2.0.0:
+    resolution: {integrity: sha512-KaFVRjoqLyF6YXCbVLNad/eS4+OfPQQn2yOd7zF/h5T/CSL2v8NpN6a5TPvtbXthAGw5nG+PuTtq+DdIZr+cRQ==}
     dependencies:
       '@types/unist': 3.0.3
     dev: false

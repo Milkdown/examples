@@ -2,7 +2,7 @@ import { defaultValueCtx, Editor, rootCtx } from '@milkdown/kit/core';
 import type { FC } from 'react';
 
 import { Milkdown, useEditor } from '@milkdown/react'
-import { blockquoteSchema, commonmark, headingSchema } from '@milkdown/kit/preset/commonmark';
+import { blockquoteSchema, commonmark, getHeadingIds, headingSchema } from '@milkdown/kit/preset/commonmark';
 import { nord } from '@milkdown/theme-nord';
 
 import '@milkdown/theme-nord/style.css';
@@ -55,11 +55,13 @@ export const MilkdownEditor: FC = () => {
             decorations: (state) => {
 
               const widgets: Decoration[] = []
+              // The id is not an attribute of the heading node. Read it from the state.
+              const headingIds = getHeadingIds(state)
 
               state.doc.descendants((node, pos) => {
                 if (node.type === headingSchema.type(ctx)) {
                   widgets.push(getAnchorWidget(pos + 1, {
-                    id: node.attrs.id,
+                    id: headingIds.get(pos),
                     level: node.attrs.level,
                     side: -1,
                   }))

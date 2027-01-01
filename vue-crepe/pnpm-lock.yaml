@@ -6,14 +6,14 @@ settings:
 
 dependencies:
   '@milkdown/crepe':
-    specifier: 7.19.1
-    version: 7.19.1(typescript@5.8.3)
+    specifier: 8.0.0
+    version: 8.0.0(@mermaid-js/core@13.0.0)(micromark@4.0.2)(typescript@5.8.3)
   '@milkdown/kit':
-    specifier: 7.19.1
-    version: 7.19.1(@codemirror/language@6.11.1)(@codemirror/state@6.5.2)(@codemirror/view@6.37.2)(typescript@5.8.3)
+    specifier: 8.0.0
+    version: 8.0.0(@codemirror/language@6.11.1)(@codemirror/state@6.5.2)(@codemirror/view@6.37.2)(micromark@4.0.2)(typescript@5.8.3)
   '@milkdown/vue':
-    specifier: 7.19.1
-    version: 7.19.1(@codemirror/language@6.11.1)(@codemirror/state@6.5.2)(@codemirror/view@6.37.2)(typescript@5.8.3)(vue@3.5.24)
+    specifier: 8.0.0
+    version: 8.0.0(vue@3.5.24)
   '@type-config/strict':
     specifier: ^1.2.1
     version: 1.2.1
@@ -86,7 +86,7 @@ packages:
       '@codemirror/lang-javascript': 6.2.4
       '@codemirror/language': 6.11.1
       '@lezer/common': 1.2.3
-      '@lezer/highlight': 1.2.1
+      '@lezer/highlight': 1.2.5
       '@lezer/lr': 1.4.2
     dev: false
 
@@ -163,7 +163,7 @@ packages:
       '@codemirror/lang-css': 6.3.1
       '@codemirror/language': 6.11.1
       '@lezer/common': 1.2.3
-      '@lezer/highlight': 1.2.1
+      '@lezer/highlight': 1.2.5
       '@lezer/lr': 1.4.2
     dev: false
 
@@ -176,7 +176,7 @@ packages:
       '@codemirror/state': 6.5.2
       '@codemirror/view': 6.37.2
       '@lezer/common': 1.2.3
-      '@lezer/highlight': 1.2.1
+      '@lezer/highlight': 1.2.5
       '@lezer/lr': 1.4.2
     dev: false
 
@@ -236,7 +236,7 @@ packages:
       '@codemirror/language': 6.11.1
       '@codemirror/state': 6.5.2
       '@lezer/common': 1.2.3
-      '@lezer/highlight': 1.2.1
+      '@lezer/highlight': 1.2.5
       '@lezer/lr': 1.4.2
     dev: false
 
@@ -247,7 +247,7 @@ packages:
       '@codemirror/lang-javascript': 6.2.4
       '@codemirror/language': 6.11.1
       '@lezer/common': 1.2.3
-      '@lezer/highlight': 1.2.1
+      '@lezer/highlight': 1.2.5
       '@lezer/lr': 1.4.2
     dev: false
 
@@ -256,7 +256,7 @@ packages:
     dependencies:
       '@codemirror/language': 6.11.1
       '@lezer/common': 1.2.3
-      '@lezer/highlight': 1.2.1
+      '@lezer/highlight': 1.2.5
       '@lezer/lr': 1.4.2
     dev: false
 
@@ -278,7 +278,7 @@ packages:
       '@codemirror/language': 6.11.1
       '@codemirror/state': 6.5.2
       '@lezer/common': 1.2.3
-      '@lezer/highlight': 1.2.1
+      '@lezer/highlight': 1.2.5
       '@lezer/lr': 1.4.2
       '@lezer/yaml': 1.0.3
     dev: false
@@ -316,7 +316,7 @@ packages:
       '@codemirror/state': 6.5.2
       '@codemirror/view': 6.37.2
       '@lezer/common': 1.2.3
-      '@lezer/highlight': 1.2.1
+      '@lezer/highlight': 1.2.5
       '@lezer/lr': 1.4.2
       style-mod: 4.1.2
     dev: false
@@ -355,7 +355,7 @@ packages:
       '@codemirror/language': 6.11.1
       '@codemirror/state': 6.5.2
       '@codemirror/view': 6.37.2
-      '@lezer/highlight': 1.2.1
+      '@lezer/highlight': 1.2.5
     dev: false
 
   /@codemirror/view@6.37.2:
@@ -617,11 +617,15 @@ packages:
     resolution: {integrity: sha512-w7ojc8ejBqr2REPsWxJjrMFsA/ysDCFICn8zEOR9mrqzOu2amhITYuLD8ag6XZf0CFXDrhKqw7+tW8cX66NaDA==}
     dev: false
 
+  /@lezer/common@1.5.7:
+    resolution: {integrity: sha512-3+3PN+M/3xSjrlQz8/wBPOl+JYGJ+G37ZszHfnhphFwj41qPUPxsz4WEic3ZyVpL23rX1qefaGqz0lA7jGUqwg==}
+    dev: false
+
   /@lezer/cpp@1.1.3:
     resolution: {integrity: sha512-ykYvuFQKGsRi6IcE+/hCSGUhb/I4WPjd3ELhEblm2wS2cOznDFzO+ubK2c+ioysOnlZ3EduV+MVQFCPzAIoY3w==}
     dependencies:
       '@lezer/common': 1.2.3
-      '@lezer/highlight': 1.2.1
+      '@lezer/highlight': 1.2.5
       '@lezer/lr': 1.4.2
     dev: false
 
@@ -629,7 +633,7 @@ packages:
     resolution: {integrity: sha512-2F5tOqzKEKbCUNraIXc0f6HKeyKlmMWJnBB0i4XW6dJgssrZO/YlZ2pY5xgyqDleqqhiNJ3dQhbrV2aClZQMvg==}
     dependencies:
       '@lezer/common': 1.2.3
-      '@lezer/highlight': 1.2.1
+      '@lezer/highlight': 1.2.5
       '@lezer/lr': 1.4.2
     dev: false
 
@@ -637,21 +641,21 @@ packages:
     resolution: {integrity: sha512-xToRsYxwsgJNHTgNdStpcvmbVuKxTapV0dM0wey1geMMRc9aggoVyKgzYp41D2/vVOx+Ii4hmE206kvxIXBVXQ==}
     dependencies:
       '@lezer/common': 1.2.3
-      '@lezer/highlight': 1.2.1
+      '@lezer/highlight': 1.2.5
       '@lezer/lr': 1.4.2
     dev: false
 
-  /@lezer/highlight@1.2.1:
-    resolution: {integrity: sha512-Z5duk4RN/3zuVO7Jq0pGLJ3qynpxUVsh7IbUbGj88+uV2ApSAn6kWg2au3iJb+0Zi7kKtqffIESgNcRXWZWmSA==}
+  /@lezer/highlight@1.2.5:
+    resolution: {integrity: sha512-O1GMVKgtf5YspFaRzpmqkVgMtIk2HG9uMAbH6wdAIdNh3TVzCsch/+cRi+6l2//UGDKe6NB9BW3cvuR5ezMQ0w==}
     dependencies:
-      '@lezer/common': 1.2.3
+      '@lezer/common': 1.5.7
     dev: false
 
   /@lezer/html@1.3.10:
     resolution: {integrity: sha512-dqpT8nISx/p9Do3AchvYGV3qYc4/rKr3IBZxlHmpIKam56P47RSHkSF5f13Vu9hebS1jM0HmtJIwLbWz1VIY6w==}
     dependencies:
       '@lezer/common': 1.2.3
-      '@lezer/highlight': 1.2.1
+      '@lezer/highlight': 1.2.5
       '@lezer/lr': 1.4.2
     dev: false
 
@@ -659,7 +663,7 @@ packages:
     resolution: {integrity: sha512-yHquUfujwg6Yu4Fd1GNHCvidIvJwi/1Xu2DaKl/pfWIA2c1oXkVvawH3NyXhCaFx4OdlYBVX5wvz2f7Aoa/4Xw==}
     dependencies:
       '@lezer/common': 1.2.3
-      '@lezer/highlight': 1.2.1
+      '@lezer/highlight': 1.2.5
       '@lezer/lr': 1.4.2
     dev: false
 
@@ -667,7 +671,7 @@ packages:
     resolution: {integrity: sha512-ATOImjeVJuvgm3JQ/bpo2Tmv55HSScE2MTPnKRMRIPx2cLhHGyX2VnqpHhtIV1tVzIjZDbcWQm+NCTF40ggZVw==}
     dependencies:
       '@lezer/common': 1.2.3
-      '@lezer/highlight': 1.2.1
+      '@lezer/highlight': 1.2.5
       '@lezer/lr': 1.4.2
     dev: false
 
@@ -675,7 +679,7 @@ packages:
     resolution: {integrity: sha512-BP9KzdF9Y35PDpv04r0VeSTKDeox5vVr3efE7eBbx3r4s3oNLfunchejZhjArmeieBH+nVOpgIiBJpEAv8ilqQ==}
     dependencies:
       '@lezer/common': 1.2.3
-      '@lezer/highlight': 1.2.1
+      '@lezer/highlight': 1.2.5
       '@lezer/lr': 1.4.2
     dev: false
 
@@ -689,14 +693,14 @@ packages:
     resolution: {integrity: sha512-kfw+2uMrQ/wy/+ONfrH83OkdFNM0ye5Xq96cLlaCy7h5UT9FO54DU4oRoIc0CSBh5NWmWuiIJA7NGLMJbQ+Oxg==}
     dependencies:
       '@lezer/common': 1.2.3
-      '@lezer/highlight': 1.2.1
+      '@lezer/highlight': 1.2.5
     dev: false
 
   /@lezer/php@1.0.2:
     resolution: {integrity: sha512-GN7BnqtGRpFyeoKSEqxvGvhJQiI4zkgmYnDk/JIyc7H7Ifc1tkPnUn/R2R8meH3h/aBf5rzjvU8ZQoyiNDtDrA==}
     dependencies:
       '@lezer/common': 1.2.3
-      '@lezer/highlight': 1.2.1
+      '@lezer/highlight': 1.2.5
       '@lezer/lr': 1.4.2
     dev: false
 
@@ -704,7 +708,7 @@ packages:
     resolution: {integrity: sha512-31FiUrU7z9+d/ElGQLJFXl+dKOdx0jALlP3KEOsGTex8mvj+SoE1FgItcHWK/axkxCHGUSpqIHt6JAWfWu9Rhg==}
     dependencies:
       '@lezer/common': 1.2.3
-      '@lezer/highlight': 1.2.1
+      '@lezer/highlight': 1.2.5
       '@lezer/lr': 1.4.2
     dev: false
 
@@ -712,7 +716,7 @@ packages:
     resolution: {integrity: sha512-Lz5sIPBdF2FUXcWeCu1//ojFAZqzTQNRga0aYv6dYXqJqPfMdCAI0NzajWUd4Xijj1IKJLtjoXRPMvTKWBcqKg==}
     dependencies:
       '@lezer/common': 1.2.3
-      '@lezer/highlight': 1.2.1
+      '@lezer/highlight': 1.2.5
       '@lezer/lr': 1.4.2
     dev: false
 
@@ -720,7 +724,7 @@ packages:
     resolution: {integrity: sha512-3mMGdCTUZ/84ArHOuXWQr37pnf7f+Nw9ycPUeKX+wu19b7pSMcZGLbaXwvD2APMBDOGxPmpK/O6S1v1EvLoqgQ==}
     dependencies:
       '@lezer/common': 1.2.3
-      '@lezer/highlight': 1.2.1
+      '@lezer/highlight': 1.2.5
       '@lezer/lr': 1.4.2
     dev: false
 
@@ -728,7 +732,7 @@ packages:
     resolution: {integrity: sha512-CdDwirL0OEaStFue/66ZmFSeppuL6Dwjlk8qk153mSQwiSH/Dlri4GNymrNWnUmPl2Um7QfV1FO9KFUyX3Twww==}
     dependencies:
       '@lezer/common': 1.2.3
-      '@lezer/highlight': 1.2.1
+      '@lezer/highlight': 1.2.5
       '@lezer/lr': 1.4.2
     dev: false
 
@@ -736,7 +740,7 @@ packages:
     resolution: {integrity: sha512-GuBLekbw9jDBDhGur82nuwkxKQ+a3W5H0GfaAthDXcAu+XdpS43VlnxA9E9hllkpSP5ellRDKjLLj7Lu9Wr6xA==}
     dependencies:
       '@lezer/common': 1.2.3
-      '@lezer/highlight': 1.2.1
+      '@lezer/highlight': 1.2.5
       '@lezer/lr': 1.4.2
     dev: false
 
@@ -744,8 +748,512 @@ packages:
     resolution: {integrity: sha512-l0h88YhZFyKdXIFNfSWpyjStDjGHwZ/U7iobcK1cQQD8sejsONdQtTVU+1wVN1PBw40PiiHB1vA5S7VTfQiP9g==}
     dev: false
 
-  /@milkdown/components@7.19.1(@codemirror/language@6.11.1)(@codemirror/state@6.5.2)(@codemirror/view@6.37.2)(typescript@5.8.3):
-    resolution: {integrity: sha512-n1M0pa+79SaCFDnoJbYcsD917zNQuqCqe5bae66Q9oRpzt/froMZ4m9R2Hdk87g2MVZl3OKkotWtFTETCWc3ag==}
+  /@mermaid-js/core@13.0.0:
+    resolution: {integrity: sha512-JRZ3X1hfxN/WOmtM+7eAAFoqOmnPWjti4i6O7csP7YVSVtwETZFMHdtj7uZ+sP1AqbOElO9cPCCPMdF6NZmjmQ==}
+    engines: {node: '>=20'}
+    dev: false
+
+  /@mermaid-js/diagram-agentflow@13.0.0(@mermaid-js/core@13.0.0)(@mermaid-js/shared@13.0.0):
+    resolution: {integrity: sha512-VG1/bHnw57sURbtGDiVBk7jRIGSLa+rqNQ+xzG5rVt2nO7ZtSDkMvBnayiM+majelac64myn5vACA0XuFqKaBQ==}
+    engines: {node: '>=20'}
+    peerDependencies:
+      '@mermaid-js/core': 13.0.0
+      '@mermaid-js/shared': 13.0.0
+    dependencies:
+      '@mermaid-js/core': 13.0.0
+      '@mermaid-js/shared': 13.0.0(@mermaid-js/core@13.0.0)
+    dev: false
+
+  /@mermaid-js/diagram-architecture@13.0.0(@mermaid-js/core@13.0.0)(@mermaid-js/shared@13.0.0):
+    resolution: {integrity: sha512-VPQFovSW4MgiHcidN6uhEWONB4Ktsvn459R1CJMqJWRLM+FQr+d+7OvRgIcPShMOfHAJkyIrw608mHcbs1qxWQ==}
+    engines: {node: '>=20'}
+    peerDependencies:
+      '@mermaid-js/core': 13.0.0
+      '@mermaid-js/shared': 13.0.0
+    dependencies:
+      '@mermaid-js/core': 13.0.0
+      '@mermaid-js/shared': 13.0.0(@mermaid-js/core@13.0.0)
+    dev: false
+
+  /@mermaid-js/diagram-block@13.0.0(@mermaid-js/core@13.0.0)(@mermaid-js/shared@13.0.0):
+    resolution: {integrity: sha512-8982stb8Ibd4x4Vdj/31pqqYzfDMSuZu+hAkvMKEEXklnnpjByE1xHXDt3fGP3TiBgLj/DI9EWHslcBZlOPqmQ==}
+    engines: {node: '>=20'}
+    peerDependencies:
+      '@mermaid-js/core': 13.0.0
+      '@mermaid-js/shared': 13.0.0
+    dependencies:
+      '@mermaid-js/core': 13.0.0
+      '@mermaid-js/shared': 13.0.0(@mermaid-js/core@13.0.0)
+    dev: false
+
+  /@mermaid-js/diagram-c4@13.0.0(@mermaid-js/core@13.0.0)(@mermaid-js/shared@13.0.0):
+    resolution: {integrity: sha512-2ArjNS08pQ7qO1pKZY0gRZz18BWDOHfeb8gDAZr5pJdG0PUJVhrx0n5db7n3vCLSfXV+phz+xN4ifdcT4gvt9Q==}
+    engines: {node: '>=20'}
+    peerDependencies:
+      '@mermaid-js/core': 13.0.0
+      '@mermaid-js/shared': 13.0.0
+    dependencies:
+      '@mermaid-js/core': 13.0.0
+      '@mermaid-js/shared': 13.0.0(@mermaid-js/core@13.0.0)
+    dev: false
+
+  /@mermaid-js/diagram-class@13.0.0(@mermaid-js/core@13.0.0)(@mermaid-js/shared@13.0.0):
+    resolution: {integrity: sha512-69senhdGf7ReXIsk4Bg0lwmUOn/RhJvAUbe65zWPGJR5O6AtEXxNpzKDMjoSUBLnBZonyNmaNqKX3lhqYjPPdg==}
+    engines: {node: '>=20'}
+    peerDependencies:
+      '@mermaid-js/core': 13.0.0
+      '@mermaid-js/shared': 13.0.0
+    dependencies:
+      '@mermaid-js/core': 13.0.0
+      '@mermaid-js/shared': 13.0.0(@mermaid-js/core@13.0.0)
+    dev: false
+
+  /@mermaid-js/diagram-cynefin@13.0.0(@mermaid-js/core@13.0.0)(@mermaid-js/shared@13.0.0):
+    resolution: {integrity: sha512-/jkXjEbpFX+Om2Tk8Jd33RA807+D4KQiTctcPzuoxySWWO126u/Qhi0eZnJLCCqD8C1r+mjEZrnSBG9zgRmeOg==}
+    engines: {node: '>=20'}
+    peerDependencies:
+      '@mermaid-js/core': 13.0.0
+      '@mermaid-js/shared': 13.0.0
+    dependencies:
+      '@mermaid-js/core': 13.0.0
+      '@mermaid-js/shared': 13.0.0(@mermaid-js/core@13.0.0)
+    dev: false
+
+  /@mermaid-js/diagram-er@13.0.0(@mermaid-js/core@13.0.0)(@mermaid-js/shared@13.0.0):
+    resolution: {integrity: sha512-4nQNNNWExbCz21m/kZedF1HFGoVDDJplagk4bX7WEDbcaClT04fiLoS4FbZabluv14dfdcmNoNE/dsSs/aMBLA==}
+    engines: {node: '>=20'}
+    peerDependencies:
+      '@mermaid-js/core': 13.0.0
+      '@mermaid-js/shared': 13.0.0
+    dependencies:
+      '@mermaid-js/core': 13.0.0
+      '@mermaid-js/shared': 13.0.0(@mermaid-js/core@13.0.0)
+    dev: false
+
+  /@mermaid-js/diagram-eventmodeling@13.0.0(@mermaid-js/core@13.0.0)(@mermaid-js/shared@13.0.0):
+    resolution: {integrity: sha512-cnh48se4SUUuhbV1m6lNo5p2TQRftc18lkA9S/SYZ0pxjzJasg9YwgIpE9/5vz0v7lgGSx1oc5hfZ1s/PXLICg==}
+    engines: {node: '>=20'}
+    peerDependencies:
+      '@mermaid-js/core': 13.0.0
+      '@mermaid-js/shared': 13.0.0
+    dependencies:
+      '@mermaid-js/core': 13.0.0
+      '@mermaid-js/shared': 13.0.0(@mermaid-js/core@13.0.0)
+    dev: false
+
+  /@mermaid-js/diagram-flowchart@13.0.0(@mermaid-js/core@13.0.0)(@mermaid-js/shared@13.0.0):
+    resolution: {integrity: sha512-w9WS/LHDkrxhhnjBHGH7uXi5yt6xu1KYg00HqC6O67mJxYKLmkI1Fc6z2eScwRQ4Sbx3BC0aYy9X8UzdSkjA2w==}
+    engines: {node: '>=20'}
+    peerDependencies:
+      '@mermaid-js/core': 13.0.0
+      '@mermaid-js/shared': 13.0.0
+    dependencies:
+      '@mermaid-js/core': 13.0.0
+      '@mermaid-js/shared': 13.0.0(@mermaid-js/core@13.0.0)
+    dev: false
+
+  /@mermaid-js/diagram-gantt@13.0.0(@mermaid-js/core@13.0.0)(@mermaid-js/shared@13.0.0):
+    resolution: {integrity: sha512-1uRFgbc6Abu6dMt4B+BYI8sDFWq07oiAW5U7HWWXkLFyxsyx2CPGv8Zwjk0C005q7uhopZAhZ5zRZq+ExPxaIw==}
+    engines: {node: '>=20'}
+    peerDependencies:
+      '@mermaid-js/core': 13.0.0
+      '@mermaid-js/shared': 13.0.0
+    dependencies:
+      '@mermaid-js/core': 13.0.0
+      '@mermaid-js/shared': 13.0.0(@mermaid-js/core@13.0.0)
+    dev: false
+
+  /@mermaid-js/diagram-gitgraph@13.0.0(@mermaid-js/core@13.0.0)(@mermaid-js/shared@13.0.0):
+    resolution: {integrity: sha512-S44+v3HktyJaQo3zU1etT3cpoRNtVL3a4n9NrnxfR8nfwJbHGAGDBqkhmhbkzoXE67yaKBoxNV1vnITRHNygBA==}
+    engines: {node: '>=20'}
+    peerDependencies:
+      '@mermaid-js/core': 13.0.0
+      '@mermaid-js/shared': 13.0.0
+    dependencies:
+      '@mermaid-js/core': 13.0.0
+      '@mermaid-js/shared': 13.0.0(@mermaid-js/core@13.0.0)
+    dev: false
+
+  /@mermaid-js/diagram-info@13.0.0(@mermaid-js/core@13.0.0)(@mermaid-js/shared@13.0.0):
+    resolution: {integrity: sha512-QR67gGExsvj51M4pvo1Sk3hUxIqBPhvKZsP0IF/GP3uHV7raCd/VjAiXO4/GerCG6aIsYVcJ4bAw4DesvYSfrg==}
+    engines: {node: '>=20'}
+    peerDependencies:
+      '@mermaid-js/core': 13.0.0
+      '@mermaid-js/shared': 13.0.0
+    dependencies:
+      '@mermaid-js/core': 13.0.0
+      '@mermaid-js/shared': 13.0.0(@mermaid-js/core@13.0.0)
+    dev: false
+
+  /@mermaid-js/diagram-ishikawa@13.0.0(@mermaid-js/core@13.0.0)(@mermaid-js/shared@13.0.0):
+    resolution: {integrity: sha512-vbwi0YLhxnrIXPoSh02OtTW4QXWbIgfAO1iipZjo9UmRgNHsSbZtu4tgbiC92accxDHGCFcc1HaxTaEiFO6ToQ==}
+    engines: {node: '>=20'}
+    peerDependencies:
+      '@mermaid-js/core': 13.0.0
+      '@mermaid-js/shared': 13.0.0
+    dependencies:
+      '@mermaid-js/core': 13.0.0
+      '@mermaid-js/shared': 13.0.0(@mermaid-js/core@13.0.0)
+    dev: false
+
+  /@mermaid-js/diagram-journey@13.0.0(@mermaid-js/core@13.0.0)(@mermaid-js/shared@13.0.0):
+    resolution: {integrity: sha512-8nVCp5KQOnLeymdZX6spnVrYTqJm4rzHu2HuE4lyUTVelHgUa7fEfjpqjM5uRkJRuO30E86/aajOqyhc+GfJXA==}
+    engines: {node: '>=20'}
+    peerDependencies:
+      '@mermaid-js/core': 13.0.0
+      '@mermaid-js/shared': 13.0.0
+    dependencies:
+      '@mermaid-js/core': 13.0.0
+      '@mermaid-js/shared': 13.0.0(@mermaid-js/core@13.0.0)
+    dev: false
+
+  /@mermaid-js/diagram-json@13.0.0(@mermaid-js/core@13.0.0)(@mermaid-js/shared@13.0.0):
+    resolution: {integrity: sha512-+J/08H4UMDO/a4qNVfCepXCdl6dxHQ6ldV0wy8lXLcWHCa/9C/ulVUDQFGDi8Y3bLeXPfG9HwJqYO257Imi8OQ==}
+    engines: {node: '>=20'}
+    peerDependencies:
+      '@mermaid-js/core': 13.0.0
+      '@mermaid-js/shared': 13.0.0
+    dependencies:
+      '@mermaid-js/core': 13.0.0
+      '@mermaid-js/shared': 13.0.0(@mermaid-js/core@13.0.0)
+    dev: false
+
+  /@mermaid-js/diagram-kanban@13.0.0(@mermaid-js/core@13.0.0)(@mermaid-js/shared@13.0.0):
+    resolution: {integrity: sha512-F3xNKOYjjhYDxctTyZf+ZxIeCUZmj8MJLKTVXYToYQq88pn5dR2wkNSu9Ac5cjRpx2y+8ZoWVowsNKhZ2Jdqtw==}
+    engines: {node: '>=20'}
+    peerDependencies:
+      '@mermaid-js/core': 13.0.0
+      '@mermaid-js/shared': 13.0.0
+    dependencies:
+      '@mermaid-js/core': 13.0.0
+      '@mermaid-js/shared': 13.0.0(@mermaid-js/core@13.0.0)
+    dev: false
+
+  /@mermaid-js/diagram-mindmap@13.0.0(@mermaid-js/core@13.0.0)(@mermaid-js/shared@13.0.0):
+    resolution: {integrity: sha512-+MJvxCAohHaWkibKMX8HlGOKQeEFC+W+PNt9kZMpBDgTdViKsWDca7UW+DcayMKzMDl3BA24H7h+d9N6mjXXig==}
+    engines: {node: '>=20'}
+    peerDependencies:
+      '@mermaid-js/core': 13.0.0
+      '@mermaid-js/shared': 13.0.0
+    dependencies:
+      '@mermaid-js/core': 13.0.0
+      '@mermaid-js/shared': 13.0.0(@mermaid-js/core@13.0.0)
+    dev: false
+
+  /@mermaid-js/diagram-packet@13.0.0(@mermaid-js/core@13.0.0)(@mermaid-js/shared@13.0.0):
+    resolution: {integrity: sha512-4L869lldKV6UGv60Thte7qa0iTdQbWAAq5C3kZ6uAY9ulld+uls1mTrgwsQ/Hpw5V9FqT1ZahXpDcOvys3Jnyw==}
+    engines: {node: '>=20'}
+    peerDependencies:
+      '@mermaid-js/core': 13.0.0
+      '@mermaid-js/shared': 13.0.0
+    dependencies:
+      '@mermaid-js/core': 13.0.0
+      '@mermaid-js/shared': 13.0.0(@mermaid-js/core@13.0.0)
+    dev: false
+
+  /@mermaid-js/diagram-pie@13.0.0(@mermaid-js/core@13.0.0)(@mermaid-js/shared@13.0.0):
+    resolution: {integrity: sha512-K8uqH00Mkz/yCyiYNxjiLQmsA+icwaCdo9RJ1x2kUpQ6+ukrSaAkA6kVinIOp22nY+HZt9w46imiHFloPZZRgA==}
+    engines: {node: '>=20'}
+    peerDependencies:
+      '@mermaid-js/core': 13.0.0
+      '@mermaid-js/shared': 13.0.0
+    dependencies:
+      '@mermaid-js/core': 13.0.0
+      '@mermaid-js/shared': 13.0.0(@mermaid-js/core@13.0.0)
+    dev: false
+
+  /@mermaid-js/diagram-quadrant@13.0.0(@mermaid-js/core@13.0.0)(@mermaid-js/shared@13.0.0):
+    resolution: {integrity: sha512-ps7atUgZWlcdkd/SLEDnnlF9SE/FhZx8jbvI2cWgR5MhQaUI4YE0uWvO+Cm0jiRHtHlraKXmWs3lP8Q+2wfB6A==}
+    engines: {node: '>=20'}
+    peerDependencies:
+      '@mermaid-js/core': 13.0.0
+      '@mermaid-js/shared': 13.0.0
+    dependencies:
+      '@mermaid-js/core': 13.0.0
+      '@mermaid-js/shared': 13.0.0(@mermaid-js/core@13.0.0)
+    dev: false
+
+  /@mermaid-js/diagram-radar@13.0.0(@mermaid-js/core@13.0.0)(@mermaid-js/shared@13.0.0):
+    resolution: {integrity: sha512-v83gOEn7wv7Z2vDtsDUNqQcqwTr9TSJ7bXk0IyfUeLm1exD5f+rrHn5sZpDzQA6hh+QoMGaGTc6a8C5xveYHlw==}
+    engines: {node: '>=20'}
+    peerDependencies:
+      '@mermaid-js/core': 13.0.0
+      '@mermaid-js/shared': 13.0.0
+    dependencies:
+      '@mermaid-js/core': 13.0.0
+      '@mermaid-js/shared': 13.0.0(@mermaid-js/core@13.0.0)
+    dev: false
+
+  /@mermaid-js/diagram-railroad@13.0.0(@mermaid-js/core@13.0.0)(@mermaid-js/shared@13.0.0):
+    resolution: {integrity: sha512-we2/EMdi/Ao+ov5dAwDnegiM118wfZYcNsX3Q+Rld70Zdimmn1xeB+axc/Uh8ayXXHNA5RjncEa8SYLlgQ4xMw==}
+    engines: {node: '>=20'}
+    peerDependencies:
+      '@mermaid-js/core': 13.0.0
+      '@mermaid-js/shared': 13.0.0
+    dependencies:
+      '@mermaid-js/core': 13.0.0
+      '@mermaid-js/shared': 13.0.0(@mermaid-js/core@13.0.0)
+    dev: false
+
+  /@mermaid-js/diagram-requirement@13.0.0(@mermaid-js/core@13.0.0)(@mermaid-js/shared@13.0.0):
+    resolution: {integrity: sha512-RcxYUR+dGNsHse0LPlsM0GTYaBFblx7H5joUyXPUVfnPZiGpFqnKjDUtYR9SLS+wh6omMyVQ1D6Frmkoq/EnAA==}
+    engines: {node: '>=20'}
+    peerDependencies:
+      '@mermaid-js/core': 13.0.0
+      '@mermaid-js/shared': 13.0.0
+    dependencies:
+      '@mermaid-js/core': 13.0.0
+      '@mermaid-js/shared': 13.0.0(@mermaid-js/core@13.0.0)
+    dev: false
+
+  /@mermaid-js/diagram-sankey@13.0.0(@mermaid-js/core@13.0.0)(@mermaid-js/shared@13.0.0):
+    resolution: {integrity: sha512-6EKDLzq0PS1g1p83hFP1qsj6cJcfDjBt9/8oCKd39EILRYjU4ds0pFe3+9R6ATOihHWcicuT5XaVbb+lI0rXQQ==}
+    engines: {node: '>=20'}
+    peerDependencies:
+      '@mermaid-js/core': 13.0.0
+      '@mermaid-js/shared': 13.0.0
+    dependencies:
+      '@mermaid-js/core': 13.0.0
+      '@mermaid-js/shared': 13.0.0(@mermaid-js/core@13.0.0)
+    dev: false
+
+  /@mermaid-js/diagram-sequence@13.0.0(@mermaid-js/core@13.0.0)(@mermaid-js/shared@13.0.0):
+    resolution: {integrity: sha512-M+GgSP2efDB7lbpQ16//KxcPsq8JgTkVyxLd7vF1yeKP/nzhyyvHOsL8ABNqe0lXCfPtR+pA5dNPoFcTUhM34A==}
+    engines: {node: '>=20'}
+    peerDependencies:
+      '@mermaid-js/core': 13.0.0
+      '@mermaid-js/shared': 13.0.0
+    dependencies:
+      '@mermaid-js/core': 13.0.0
+      '@mermaid-js/shared': 13.0.0(@mermaid-js/core@13.0.0)
+    dev: false
+
+  /@mermaid-js/diagram-state@13.0.0(@mermaid-js/core@13.0.0)(@mermaid-js/shared@13.0.0):
+    resolution: {integrity: sha512-1JFEZv13FoWX8jjaD/bSvYpAsjFHMM3NwxHMMX0PqPEePjJw04Te8J3xSnUsUwaeZrNKuS/S31rnG+0wLOHnGw==}
+    engines: {node: '>=20'}
+    peerDependencies:
+      '@mermaid-js/core': 13.0.0
+      '@mermaid-js/shared': 13.0.0
+    dependencies:
+      '@mermaid-js/core': 13.0.0
+      '@mermaid-js/shared': 13.0.0(@mermaid-js/core@13.0.0)
+    dev: false
+
+  /@mermaid-js/diagram-timeline@13.0.0(@mermaid-js/core@13.0.0)(@mermaid-js/shared@13.0.0):
+    resolution: {integrity: sha512-ie8SauXukA33QkOn1ZIm0/D42quyz9QxDnrjcALFBWsD8os+G8N+GPRfOSWrR123V+cj+h75eF4GDsc0OVOoug==}
+    engines: {node: '>=20'}
+    peerDependencies:
+      '@mermaid-js/core': 13.0.0
+      '@mermaid-js/shared': 13.0.0
+    dependencies:
+      '@mermaid-js/core': 13.0.0
+      '@mermaid-js/shared': 13.0.0(@mermaid-js/core@13.0.0)
+    dev: false
+
+  /@mermaid-js/diagram-treemap@13.0.0(@mermaid-js/core@13.0.0)(@mermaid-js/shared@13.0.0):
+    resolution: {integrity: sha512-sBQfJI62PLm0ch2BOToOtD01BkhZmsJ4ONU2SVaaWUvdOcKQWxNjH0B46s+WElpFPsX/6HJpbyOhbQEHqFgfKQ==}
+    engines: {node: '>=20'}
+    peerDependencies:
+      '@mermaid-js/core': 13.0.0
+      '@mermaid-js/shared': 13.0.0
+    dependencies:
+      '@mermaid-js/core': 13.0.0
+      '@mermaid-js/shared': 13.0.0(@mermaid-js/core@13.0.0)
+    dev: false
+
+  /@mermaid-js/diagram-treeview@13.0.0(@mermaid-js/core@13.0.0)(@mermaid-js/shared@13.0.0):
+    resolution: {integrity: sha512-eAPU1msYZA7xY8yETt2L6Yr2SmvPzl4a/Z5St5EXl0PeZL8zLugfeJqs79KABJgG+ckxgA8/jFb5pOUyOm97Kw==}
+    engines: {node: '>=20'}
+    peerDependencies:
+      '@mermaid-js/core': 13.0.0
+      '@mermaid-js/shared': 13.0.0
+    dependencies:
+      '@mermaid-js/core': 13.0.0
+      '@mermaid-js/shared': 13.0.0(@mermaid-js/core@13.0.0)
+    dev: false
+
+  /@mermaid-js/diagram-usecase@13.0.0(@mermaid-js/core@13.0.0)(@mermaid-js/shared@13.0.0):
+    resolution: {integrity: sha512-zNvVG8Mde/ju19umDJfk/RnkpcZO6kFjiVhXL+rUGnS3fSS0urm0mbFMt62PhxBXft3C9J/EHZvkTj74prmJ9g==}
+    engines: {node: '>=20'}
+    peerDependencies:
+      '@mermaid-js/core': 13.0.0
+      '@mermaid-js/shared': 13.0.0
+    dependencies:
+      '@mermaid-js/core': 13.0.0
+      '@mermaid-js/shared': 13.0.0(@mermaid-js/core@13.0.0)
+    dev: false
+
+  /@mermaid-js/diagram-venn@13.0.0(@mermaid-js/core@13.0.0)(@mermaid-js/shared@13.0.0):
+    resolution: {integrity: sha512-cCjSjacDeYAnuODI7XBsevICwUzrfnjM4SzJ8EHIT5MJNMoFan4YiXfMgKVjbTVrwZ9Ydld4Tqg3zwb77Z8dEw==}
+    engines: {node: '>=20'}
+    peerDependencies:
+      '@mermaid-js/core': 13.0.0
+      '@mermaid-js/shared': 13.0.0
+    dependencies:
+      '@mermaid-js/core': 13.0.0
+      '@mermaid-js/shared': 13.0.0(@mermaid-js/core@13.0.0)
+    dev: false
+
+  /@mermaid-js/diagram-wardley@13.0.0(@mermaid-js/core@13.0.0)(@mermaid-js/shared@13.0.0):
+    resolution: {integrity: sha512-oSykiiPJY12mxHzbge7KhW50ca+DDqEucRNJBSLLd6E3R5zlCwR0Aou7x7KUupxMi0vto0Tw3vyoUq5rr91Eww==}
+    engines: {node: '>=20'}
+    peerDependencies:
+      '@mermaid-js/core': 13.0.0
+      '@mermaid-js/shared': 13.0.0
+    dependencies:
+      '@mermaid-js/core': 13.0.0
+      '@mermaid-js/shared': 13.0.0(@mermaid-js/core@13.0.0)
+    dev: false
+
+  /@mermaid-js/diagram-xychart@13.0.0(@mermaid-js/core@13.0.0)(@mermaid-js/shared@13.0.0):
+    resolution: {integrity: sha512-VkPxejTHsdFgZhtLg5rG9Oj4tWUtlBeBe1AN+vVYp9SbpEytLOqyje//BYQvUTejA/AEEDElctpWjN3Bw0SVpw==}
+    engines: {node: '>=20'}
+    peerDependencies:
+      '@mermaid-js/core': 13.0.0
+      '@mermaid-js/shared': 13.0.0
+    dependencies:
+      '@mermaid-js/core': 13.0.0
+      '@mermaid-js/shared': 13.0.0(@mermaid-js/core@13.0.0)
+    dev: false
+
+  /@mermaid-js/diagram-zenuml@13.0.0(@mermaid-js/core@13.0.0)(@mermaid-js/shared@13.0.0):
+    resolution: {integrity: sha512-0IxyAIHM9t1TWwAvrkkSeh1w5YJ092sC4TvZRyHOJ9y3EisppanOUe+w96gr4FquUCyAXLFQ1ZTQmz8hTkkjnA==}
+    engines: {node: '>=20'}
+    peerDependencies:
+      '@mermaid-js/core': 13.0.0
+      '@mermaid-js/shared': 13.0.0
+    dependencies:
+      '@mermaid-js/core': 13.0.0
+      '@mermaid-js/shared': 13.0.0(@mermaid-js/core@13.0.0)
+    dev: false
+
+  /@mermaid-js/language-service@13.0.0(@mermaid-js/core@13.0.0):
+    resolution: {integrity: sha512-TVkrU3reCw63O82xaYTSdW8L55yj4ro7G7r2miX4W+zK9okNh+2RmFL4zUg4nGpjUtwsya3jMwiZy9lBRgQfkQ==}
+    engines: {node: '>=20'}
+    peerDependencies:
+      '@mermaid-js/core': 13.0.0
+      '@mermaid-js/diagram-agentflow': 13.0.0
+      '@mermaid-js/diagram-architecture': 13.0.0
+      '@mermaid-js/diagram-block': 13.0.0
+      '@mermaid-js/diagram-c4': 13.0.0
+      '@mermaid-js/diagram-class': 13.0.0
+      '@mermaid-js/diagram-cynefin': 13.0.0
+      '@mermaid-js/diagram-er': 13.0.0
+      '@mermaid-js/diagram-eventmodeling': 13.0.0
+      '@mermaid-js/diagram-flowchart': 13.0.0
+      '@mermaid-js/diagram-gantt': 13.0.0
+      '@mermaid-js/diagram-gitgraph': 13.0.0
+      '@mermaid-js/diagram-info': 13.0.0
+      '@mermaid-js/diagram-ishikawa': 13.0.0
+      '@mermaid-js/diagram-journey': 13.0.0
+      '@mermaid-js/diagram-json': 13.0.0
+      '@mermaid-js/diagram-kanban': 13.0.0
+      '@mermaid-js/diagram-mindmap': 13.0.0
+      '@mermaid-js/diagram-packet': 13.0.0
+      '@mermaid-js/diagram-pie': 13.0.0
+      '@mermaid-js/diagram-quadrant': 13.0.0
+      '@mermaid-js/diagram-radar': 13.0.0
+      '@mermaid-js/diagram-railroad': 13.0.0
+      '@mermaid-js/diagram-requirement': 13.0.0
+      '@mermaid-js/diagram-sankey': 13.0.0
+      '@mermaid-js/diagram-sequence': 13.0.0
+      '@mermaid-js/diagram-state': 13.0.0
+      '@mermaid-js/diagram-timeline': 13.0.0
+      '@mermaid-js/diagram-treemap': 13.0.0
+      '@mermaid-js/diagram-treeview': 13.0.0
+      '@mermaid-js/diagram-usecase': 13.0.0
+      '@mermaid-js/diagram-venn': 13.0.0
+      '@mermaid-js/diagram-wardley': 13.0.0
+      '@mermaid-js/diagram-xychart': 13.0.0
+    peerDependenciesMeta:
+      '@mermaid-js/diagram-agentflow':
+        optional: true
+      '@mermaid-js/diagram-architecture':
+        optional: true
+      '@mermaid-js/diagram-block':
+        optional: true
+      '@mermaid-js/diagram-c4':
+        optional: true
+      '@mermaid-js/diagram-class':
+        optional: true
+      '@mermaid-js/diagram-cynefin':
+        optional: true
+      '@mermaid-js/diagram-er':
+        optional: true
+      '@mermaid-js/diagram-eventmodeling':
+        optional: true
+      '@mermaid-js/diagram-flowchart':
+        optional: true
+      '@mermaid-js/diagram-gantt':
+        optional: true
+      '@mermaid-js/diagram-gitgraph':
+        optional: true
+      '@mermaid-js/diagram-info':
+        optional: true
+      '@mermaid-js/diagram-ishikawa':
+        optional: true
+      '@mermaid-js/diagram-journey':
+        optional: true
+      '@mermaid-js/diagram-json':
+        optional: true
+      '@mermaid-js/diagram-kanban':
+        optional: true
+      '@mermaid-js/diagram-mindmap':
+        optional: true
+      '@mermaid-js/diagram-packet':
+        optional: true
+      '@mermaid-js/diagram-pie':
+        optional: true
+      '@mermaid-js/diagram-quadrant':
+        optional: true
+      '@mermaid-js/diagram-radar':
+        optional: true
+      '@mermaid-js/diagram-railroad':
+        optional: true
+      '@mermaid-js/diagram-requirement':
+        optional: true
+      '@mermaid-js/diagram-sankey':
+        optional: true
+      '@mermaid-js/diagram-sequence':
+        optional: true
+      '@mermaid-js/diagram-state':
+        optional: true
+      '@mermaid-js/diagram-timeline':
+        optional: true
+      '@mermaid-js/diagram-treemap':
+        optional: true
+      '@mermaid-js/diagram-treeview':
+        optional: true
+      '@mermaid-js/diagram-usecase':
+        optional: true
+      '@mermaid-js/diagram-venn':
+        optional: true
+      '@mermaid-js/diagram-wardley':
+        optional: true
+      '@mermaid-js/diagram-xychart':
+        optional: true
+    dependencies:
+      '@mermaid-js/core': 13.0.0
+    dev: false
+
+  /@mermaid-js/mermaid-base@13.0.0:
+    resolution: {integrity: sha512-PwJMOTxGztNyocJeGWtWVtny3xnPdWjFK74q+LKk8zOWjjD0n10R00TStRT2AM+Bb9bieRM6axzNrioW/1Yi8A==}
+    engines: {node: '>=20'}
+    dependencies:
+      '@mermaid-js/core': 13.0.0
+    dev: false
+
+  /@mermaid-js/shared@13.0.0(@mermaid-js/core@13.0.0):
+    resolution: {integrity: sha512-6joIC1KFJ4v2GaAFG72ypXk5Ja5oH/HwN51gY7H28+gCb7ZRg91Z7cPDrW0e8QTSsOjXIEMkzDw4vtg1mNm8CQ==}
+    engines: {node: '>=20'}
+    peerDependencies:
+      '@mermaid-js/core': 13.0.0
+    dependencies:
+      '@mermaid-js/core': 13.0.0
+    dev: false
+
+  /@milkdown/components@8.0.0(@codemirror/language@6.11.1)(@codemirror/state@6.5.2)(@codemirror/view@6.37.2)(micromark@4.0.2)(typescript@5.8.3):
+    resolution: {integrity: sha512-VMBW2i2TxEngsdRA03fhVdGYky361g76EWOWhJ9uN1V2dUaZ5Ub6BnLBl04TqXxBx1eHZ/aUTrTrPufiT53LDA==}
     peerDependencies:
       '@codemirror/language': ^6
       '@codemirror/state': ^6
@@ -755,43 +1263,55 @@ packages:
       '@codemirror/state': 6.5.2
       '@codemirror/view': 6.37.2
       '@floating-ui/dom': 1.7.1
-      '@milkdown/core': 7.19.1
-      '@milkdown/ctx': 7.19.1
-      '@milkdown/exception': 7.19.1
-      '@milkdown/plugin-tooltip': 7.19.1
-      '@milkdown/preset-commonmark': 7.19.1
-      '@milkdown/preset-gfm': 7.19.1
-      '@milkdown/prose': 7.19.1
-      '@milkdown/transformer': 7.19.1
-      '@milkdown/utils': 7.19.1
+      '@milkdown/core': 8.0.0
+      '@milkdown/ctx': 8.0.0
+      '@milkdown/exception': 8.0.0
+      '@milkdown/plugin-diff': 8.0.0
+      '@milkdown/plugin-tooltip': 8.0.0
+      '@milkdown/preset-commonmark': 8.0.0(micromark@4.0.2)
+      '@milkdown/preset-gfm': 8.0.0(micromark@4.0.2)
+      '@milkdown/prose': 8.0.0
+      '@milkdown/transformer': 8.0.0
+      '@milkdown/utils': 8.0.0
       '@types/lodash-es': 4.17.12
       clsx: 2.1.1
       dompurify: 3.2.6
       lodash-es: 4.17.21
-      nanoid: 5.1.5
+      nanoid: 6.0.2
       unist-util-visit: 5.0.0
       vue: 3.5.24(typescript@5.8.3)
     transitivePeerDependencies:
+      - '@types/mdast'
+      - micromark
+      - micromark-util-types
       - supports-color
       - typescript
     dev: false
 
-  /@milkdown/core@7.19.1:
-    resolution: {integrity: sha512-ejUgmqpxjpxSTOw/dmVbMx09Qxo8/FBouIc8o9S/S3EKPvfC7nO4gXh7wA49MG0zJfwHWw7l0NGU3ljWQR2JSw==}
+  /@milkdown/core@8.0.0:
+    resolution: {integrity: sha512-QPsrCy1mBjnMyAKpIdq7gxUr63lhvNbwWmMJ8fFbzpUAn6+McJ0lJ8j6H7Ty6y0ya5LhUCKlR8M1ukHUeulMjg==}
     dependencies:
-      '@milkdown/ctx': 7.19.1
-      '@milkdown/exception': 7.19.1
-      '@milkdown/prose': 7.19.1
-      '@milkdown/transformer': 7.19.1
-      remark-parse: 11.0.0
-      remark-stringify: 11.0.0
-      unified: 11.0.5
+      '@milkdown/ctx': 8.0.0
+      '@milkdown/exception': 8.0.0
+      '@milkdown/prose': 8.0.0
+      '@milkdown/transformer': 8.0.0
     transitivePeerDependencies:
       - supports-color
     dev: false
 
-  /@milkdown/crepe@7.19.1(typescript@5.8.3):
-    resolution: {integrity: sha512-d9vxTQGDiqkeJBx32FgznBYvZ633MzBcPli9Np14f6w0jMj6Dp1Lh5/EG+O4Oj2Jh582PIkIRXsYssWsM313qQ==}
+  /@milkdown/crepe@8.0.0(@mermaid-js/core@13.0.0)(micromark@4.0.2)(typescript@5.8.3):
+    resolution: {integrity: sha512-jtBHyD8r2dxTOM9bctYrjiJoQPhJS/+nSnHmhwLRrzbUx9mMdHaJ8S7aG4TIKDztB6M7rH9HTJ0alWSt1LVsOQ==}
+    peerDependencies:
+      y-prosemirror: ^1.2.12
+      y-protocols: ^1.0.5
+      yjs: ^13.5.50
+    peerDependenciesMeta:
+      y-prosemirror:
+        optional: true
+      y-protocols:
+        optional: true
+      yjs:
+        optional: true
     dependencies:
       '@codemirror/commands': 6.8.1
       '@codemirror/language': 6.11.1
@@ -799,17 +1319,58 @@ packages:
       '@codemirror/state': 6.5.2
       '@codemirror/theme-one-dark': 6.1.2
       '@codemirror/view': 6.37.2
-      '@milkdown/kit': 7.19.1(@codemirror/language@6.11.1)(@codemirror/state@6.5.2)(@codemirror/view@6.37.2)(typescript@5.8.3)
-      '@types/lodash-es': 4.17.12
+      '@floating-ui/dom': 1.7.1
+      '@lezer/highlight': 1.2.5
+      '@mermaid-js/language-service': 13.0.0(@mermaid-js/core@13.0.0)
+      '@milkdown/kit': 8.0.0(@codemirror/language@6.11.1)(@codemirror/state@6.5.2)(@codemirror/view@6.37.2)(micromark@4.0.2)(typescript@5.8.3)
       clsx: 2.1.1
       codemirror: 6.0.1
-      katex: 0.16.22
-      lodash-es: 4.17.21
+      dompurify: 3.2.6
+      katex: 0.19.8
+      mermaid: 13.0.0
       prosemirror-virtual-cursor: 0.4.2
       remark-math: 6.0.0
       unist-util-visit: 5.0.0
       vue: 3.5.24(typescript@5.8.3)
+      yaml: 2.9.1
     transitivePeerDependencies:
+      - '@mermaid-js/core'
+      - '@mermaid-js/diagram-agentflow'
+      - '@mermaid-js/diagram-architecture'
+      - '@mermaid-js/diagram-block'
+      - '@mermaid-js/diagram-c4'
+      - '@mermaid-js/diagram-class'
+      - '@mermaid-js/diagram-cynefin'
+      - '@mermaid-js/diagram-er'
+      - '@mermaid-js/diagram-eventmodeling'
+      - '@mermaid-js/diagram-flowchart'
+      - '@mermaid-js/diagram-gantt'
+      - '@mermaid-js/diagram-gitgraph'
+      - '@mermaid-js/diagram-info'
+      - '@mermaid-js/diagram-ishikawa'
+      - '@mermaid-js/diagram-journey'
+      - '@mermaid-js/diagram-json'
+      - '@mermaid-js/diagram-kanban'
+      - '@mermaid-js/diagram-mindmap'
+      - '@mermaid-js/diagram-packet'
+      - '@mermaid-js/diagram-pie'
+      - '@mermaid-js/diagram-quadrant'
+      - '@mermaid-js/diagram-radar'
+      - '@mermaid-js/diagram-railroad'
+      - '@mermaid-js/diagram-requirement'
+      - '@mermaid-js/diagram-sankey'
+      - '@mermaid-js/diagram-sequence'
+      - '@mermaid-js/diagram-state'
+      - '@mermaid-js/diagram-timeline'
+      - '@mermaid-js/diagram-treemap'
+      - '@mermaid-js/diagram-treeview'
+      - '@mermaid-js/diagram-usecase'
+      - '@mermaid-js/diagram-venn'
+      - '@mermaid-js/diagram-wardley'
+      - '@mermaid-js/diagram-xychart'
+      - '@types/mdast'
+      - micromark
+      - micromark-util-types
       - prosemirror-model
       - prosemirror-state
       - prosemirror-view
@@ -817,199 +1378,339 @@ packages:
       - typescript
     dev: false
 
-  /@milkdown/ctx@7.19.1:
-    resolution: {integrity: sha512-TMee4Rwfw3snjOPSpceMNLg5KN0XLPPFsneFT6IbH4RDjkpdtCvg7h4LNbBDer2YLlqxHyG+VlcbktKhdxRLlA==}
+  /@milkdown/ctx@8.0.0:
+    resolution: {integrity: sha512-uA7AyShnEQwjeLehynEPOtyysy9qirZKNhrsqtrdA0WyyRcJRBiflOlTUTQoiOeHo0c4e10T7TwO1NLIklexOw==}
     dependencies:
-      '@milkdown/exception': 7.19.1
+      '@milkdown/exception': 8.0.0
     dev: false
 
-  /@milkdown/exception@7.19.1:
-    resolution: {integrity: sha512-rJIDJeVER2gj6AdlpvLupv/fv6pgSB3mzpUZW+jbmkAi8T2Sx68vKWq09Uzxy8v0BOenuG6QSMVdrtsYftGYvg==}
+  /@milkdown/exception@8.0.0:
+    resolution: {integrity: sha512-3CnnTWmybBCXn0F0xup1O9I5E2DM1qClHpUU26YQzPR2N/q5XXP3O7TCXxgzT3EtZKSEhb2/+SaF/JNl2Z8RJg==}
     dev: false
 
-  /@milkdown/kit@7.19.1(@codemirror/language@6.11.1)(@codemirror/state@6.5.2)(@codemirror/view@6.37.2)(typescript@5.8.3):
-    resolution: {integrity: sha512-gXiWsYttpqWIcTECgtBVud2Th6yTKHCVQBJNpeEEJjDAjewQ98rkk4MZTWssk1cnhc3WDHlYDzhPxACs47ffpA==}
+  /@milkdown/kit@8.0.0(@codemirror/language@6.11.1)(@codemirror/state@6.5.2)(@codemirror/view@6.37.2)(micromark@4.0.2)(typescript@5.8.3):
+    resolution: {integrity: sha512-A+JJzqygHHYPyf1ikuUE433hAZCTI9LihahSXss7uVWT7QpDCmtEA196JiUuMdU5shIkYojIeiclG39uOXwEPw==}
+    peerDependencies:
+      y-prosemirror: ^1.2.12
+      y-protocols: ^1.0.5
+      yjs: ^13.5.50
+    peerDependenciesMeta:
+      y-prosemirror:
+        optional: true
+      y-protocols:
+        optional: true
+      yjs:
+        optional: true
     dependencies:
-      '@milkdown/components': 7.19.1(@codemirror/language@6.11.1)(@codemirror/state@6.5.2)(@codemirror/view@6.37.2)(typescript@5.8.3)
-      '@milkdown/core': 7.19.1
-      '@milkdown/ctx': 7.19.1
-      '@milkdown/plugin-block': 7.19.1
-      '@milkdown/plugin-clipboard': 7.19.1
-      '@milkdown/plugin-cursor': 7.19.1
-      '@milkdown/plugin-history': 7.19.1
-      '@milkdown/plugin-indent': 7.19.1
-      '@milkdown/plugin-listener': 7.19.1
-      '@milkdown/plugin-slash': 7.19.1
-      '@milkdown/plugin-tooltip': 7.19.1
-      '@milkdown/plugin-trailing': 7.19.1
-      '@milkdown/plugin-upload': 7.19.1
-      '@milkdown/preset-commonmark': 7.19.1
-      '@milkdown/preset-gfm': 7.19.1
-      '@milkdown/prose': 7.19.1
-      '@milkdown/transformer': 7.19.1
-      '@milkdown/utils': 7.19.1
+      '@milkdown/components': 8.0.0(@codemirror/language@6.11.1)(@codemirror/state@6.5.2)(@codemirror/view@6.37.2)(micromark@4.0.2)(typescript@5.8.3)
+      '@milkdown/core': 8.0.0
+      '@milkdown/ctx': 8.0.0
+      '@milkdown/exception': 8.0.0
+      '@milkdown/plugin-agent': 8.0.0
+      '@milkdown/plugin-block': 8.0.0
+      '@milkdown/plugin-clipboard': 8.0.0
+      '@milkdown/plugin-collab': 8.0.0
+      '@milkdown/plugin-cursor': 8.0.0
+      '@milkdown/plugin-diff': 8.0.0
+      '@milkdown/plugin-emoji': 8.0.0
+      '@milkdown/plugin-frontmatter': 8.0.0(micromark@4.0.2)
+      '@milkdown/plugin-history': 8.0.0
+      '@milkdown/plugin-indent': 8.0.0
+      '@milkdown/plugin-listener': 8.0.0
+      '@milkdown/plugin-mdx': 8.0.0(micromark@4.0.2)
+      '@milkdown/plugin-slash': 8.0.0
+      '@milkdown/plugin-streaming': 8.0.0
+      '@milkdown/plugin-tooltip': 8.0.0
+      '@milkdown/plugin-trailing': 8.0.0
+      '@milkdown/plugin-upload': 8.0.0
+      '@milkdown/preset-commonmark': 8.0.0(micromark@4.0.2)
+      '@milkdown/preset-gfm': 8.0.0(micromark@4.0.2)
+      '@milkdown/prose': 8.0.0
+      '@milkdown/transformer': 8.0.0
+      '@milkdown/utils': 8.0.0
     transitivePeerDependencies:
       - '@codemirror/language'
       - '@codemirror/state'
       - '@codemirror/view'
+      - '@types/mdast'
+      - micromark
+      - micromark-util-types
       - supports-color
       - typescript
     dev: false
 
-  /@milkdown/plugin-block@7.19.1:
-    resolution: {integrity: sha512-VRTlagNvhw0nIuyvlB1Xv176X+JYbeZ3vxlXHwewblBE6D3UTmv2nTrC3Hi/YoNk98Yy9nqi5hvCyZ/o5X9H7A==}
+  /@milkdown/plugin-agent@8.0.0:
+    resolution: {integrity: sha512-f4iYQw96vkl95dNJpGa9srXYQHCFGOe9/3hDoFo3Y8/+wU5mQP0GpJMLXPIehHM5wjz6n2pLY1qkrKs+8+9a1g==}
+    dependencies:
+      '@milkdown/core': 8.0.0
+      '@milkdown/ctx': 8.0.0
+      '@milkdown/exception': 8.0.0
+      '@milkdown/plugin-diff': 8.0.0
+      '@milkdown/prose': 8.0.0
+      '@milkdown/utils': 8.0.0
+    transitivePeerDependencies:
+      - supports-color
+    dev: false
+
+  /@milkdown/plugin-block@8.0.0:
+    resolution: {integrity: sha512-9ELdxOjdKMePbJc2d7ACwLDpP8kPmApMgITsnhECNupgB6wuwwHf8pkZnAhQeapC77SAKIp4hq0/Mivx1egKaA==}
     dependencies:
       '@floating-ui/dom': 1.7.1
-      '@milkdown/core': 7.19.1
-      '@milkdown/ctx': 7.19.1
-      '@milkdown/prose': 7.19.1
-      '@milkdown/utils': 7.19.1
-      '@types/lodash-es': 4.17.12
-      lodash-es: 4.17.21
+      '@milkdown/core': 8.0.0
+      '@milkdown/ctx': 8.0.0
+      '@milkdown/prose': 8.0.0
+      '@milkdown/utils': 8.0.0
     transitivePeerDependencies:
       - supports-color
     dev: false
 
-  /@milkdown/plugin-clipboard@7.19.1:
-    resolution: {integrity: sha512-32AtGWaa9Z+DZT24iWoPJE2oZ7yugCZRCHErmC+1XsUCfdaofrqz7Q4j15ktrYk7GNjsEo+l4Ft+rvICDOifiQ==}
+  /@milkdown/plugin-clipboard@8.0.0:
+    resolution: {integrity: sha512-odg/wE1apZlo+R6wxlgsKVHAMCQEz48K2yTnEqrRNsxqfgx+8M9hy0eSfhn7aVv+7VUajhXy15+jxRGnsELsXg==}
     dependencies:
-      '@milkdown/core': 7.19.1
-      '@milkdown/ctx': 7.19.1
-      '@milkdown/prose': 7.19.1
-      '@milkdown/utils': 7.19.1
+      '@milkdown/core': 8.0.0
+      '@milkdown/ctx': 8.0.0
+      '@milkdown/prose': 8.0.0
+      '@milkdown/utils': 8.0.0
     transitivePeerDependencies:
       - supports-color
     dev: false
 
-  /@milkdown/plugin-cursor@7.19.1:
-    resolution: {integrity: sha512-8xJRElv2p/YNZe5X8TJRDrlBeFPWsf9IuuyhJEyJZWyM2QtBn2tfrG1k0ovDd6icyWEoppO38DEdws/NXSIfjw==}
+  /@milkdown/plugin-collab@8.0.0:
+    resolution: {integrity: sha512-2K6tXbYqSm2SMZztOoqnD2Cl9e1FSv72JUFY4IqBG9OMjN3TNt/Ethi5pXvJg7V635wNqzErHfD0lwfDLitf4w==}
+    peerDependencies:
+      y-prosemirror: ^1.2.12
+      y-protocols: ^1.0.5
+      yjs: ^13.5.50
+    peerDependenciesMeta:
+      y-prosemirror:
+        optional: true
+      y-protocols:
+        optional: true
+      yjs:
+        optional: true
     dependencies:
-      '@milkdown/ctx': 7.19.1
-      '@milkdown/prose': 7.19.1
-      '@milkdown/utils': 7.19.1
+      '@milkdown/core': 8.0.0
+      '@milkdown/ctx': 8.0.0
+      '@milkdown/exception': 8.0.0
+      '@milkdown/prose': 8.0.0
+    transitivePeerDependencies:
+      - supports-color
+    dev: false
+
+  /@milkdown/plugin-cursor@8.0.0:
+    resolution: {integrity: sha512-0P1eqDisN8Wtq9i+g2HOG+3sZS0KtNzsUu9yQDAYXmIDTIICBZDQANWKckuj3rLaPPK0x1veeD6IQEOXiOMaCw==}
+    dependencies:
+      '@milkdown/ctx': 8.0.0
+      '@milkdown/prose': 8.0.0
+      '@milkdown/utils': 8.0.0
       prosemirror-drop-indicator: 0.1.2
     transitivePeerDependencies:
       - supports-color
     dev: false
 
-  /@milkdown/plugin-history@7.19.1:
-    resolution: {integrity: sha512-xGb/ZWOXC3gEhGaYh77c+CqHYmqPnG+FHcVXG4C9FTnfy+uVZQHtVGo/dA4u0+5J0rh/p6yF7Q+V7rnCk1fmmg==}
+  /@milkdown/plugin-diff@8.0.0:
+    resolution: {integrity: sha512-hw5JSVjFK2qprNCr+d1marek1jz8gRw+UNbPrgX7K+fXDseiX9OooEK33e7xapLpFsyUYzyYkv8mvFmv7d5QlQ==}
     dependencies:
-      '@milkdown/core': 7.19.1
-      '@milkdown/ctx': 7.19.1
-      '@milkdown/prose': 7.19.1
-      '@milkdown/utils': 7.19.1
+      '@milkdown/core': 8.0.0
+      '@milkdown/ctx': 8.0.0
+      '@milkdown/prose': 8.0.0
+      '@milkdown/transformer': 8.0.0
+      '@milkdown/utils': 8.0.0
     transitivePeerDependencies:
       - supports-color
     dev: false
 
-  /@milkdown/plugin-indent@7.19.1:
-    resolution: {integrity: sha512-RAkDiiXIe9UsZ3zo0rTiieFgi/NcbUYsbs4zJgMB7EbUfLRDZ+mQE18OGDDguAzpz6vM6MWv/s/aG4Q1mj6fzQ==}
+  /@milkdown/plugin-emoji@8.0.0:
+    resolution: {integrity: sha512-kacG2wsAYMZy400MExYQ5nONI5XXE8rC86tKH2EUcYPis4Td5mc9/or4bt6iHv7a6fJCUVENIFZOAUV9PeQ+mw==}
     dependencies:
-      '@milkdown/ctx': 7.19.1
-      '@milkdown/prose': 7.19.1
-      '@milkdown/utils': 7.19.1
+      '@milkdown/core': 8.0.0
+      '@milkdown/ctx': 8.0.0
+      '@milkdown/prose': 8.0.0
+      '@milkdown/transformer': 8.0.0
+      '@milkdown/utils': 8.0.0
+      gemoji: 8.1.0
+      remark-gemoji: 8.0.0
     transitivePeerDependencies:
       - supports-color
     dev: false
 
-  /@milkdown/plugin-listener@7.19.1:
-    resolution: {integrity: sha512-2TNEIzD9yZgbi5lliQm0xX5qwIBXa5NqH3dRfLQUVg/mlN1NJ1FTAGi6QN47skKl5+lnpN4ytOeqJLTCfyguPg==}
+  /@milkdown/plugin-frontmatter@8.0.0(micromark@4.0.2):
+    resolution: {integrity: sha512-2ATIDvpC3eewXCqWPYdjtkIXpZ3n7RKqbiMIs7q90pmEllS8JFAgZRLdRS/NNugmwRj7DKIwaEsNcjUwRBBVGQ==}
     dependencies:
-      '@milkdown/core': 7.19.1
-      '@milkdown/ctx': 7.19.1
-      '@milkdown/prose': 7.19.1
+      '@milkdown/core': 8.0.0
+      '@milkdown/ctx': 8.0.0
+      '@milkdown/preset-commonmark': 8.0.0(micromark@4.0.2)
+      '@milkdown/prose': 8.0.0
+      '@milkdown/transformer': 8.0.0
+      '@milkdown/utils': 8.0.0
+      micromark-extension-frontmatter: 2.0.0
+      remark-frontmatter: 5.0.0
+    transitivePeerDependencies:
+      - '@types/mdast'
+      - micromark
+      - micromark-util-types
+      - supports-color
+    dev: false
+
+  /@milkdown/plugin-history@8.0.0:
+    resolution: {integrity: sha512-kIAC+bVQ6XEjyAVNAL6bpxCZEoGK1+yCH+2hCjsXle+ARyb+imSxAAY1ycSny18bIEDOPWub7QDHjvkzfLFRBQ==}
+    dependencies:
+      '@milkdown/core': 8.0.0
+      '@milkdown/ctx': 8.0.0
+      '@milkdown/prose': 8.0.0
+      '@milkdown/utils': 8.0.0
+    transitivePeerDependencies:
+      - supports-color
+    dev: false
+
+  /@milkdown/plugin-indent@8.0.0:
+    resolution: {integrity: sha512-8xV2K/Ukc7ND0bdqrT/8/NPzYFHyTcg28mnBuEhmcCIBrOKaba5SeykyjDZ84qTPj3LxAiFapN6hb4LqMK42wg==}
+    dependencies:
+      '@milkdown/ctx': 8.0.0
+      '@milkdown/prose': 8.0.0
+      '@milkdown/utils': 8.0.0
+    transitivePeerDependencies:
+      - supports-color
+    dev: false
+
+  /@milkdown/plugin-listener@8.0.0:
+    resolution: {integrity: sha512-x8JFDMNm18QBQYkbmByYS+LrC0L49u9XreEABobPEARKgRG5wIF5qvIk71ljdQORLO/j+WPKvNQc4Vgxn8exHg==}
+    dependencies:
+      '@milkdown/core': 8.0.0
+      '@milkdown/ctx': 8.0.0
+      '@milkdown/prose': 8.0.0
       '@types/lodash-es': 4.17.12
       lodash-es: 4.17.21
     transitivePeerDependencies:
       - supports-color
     dev: false
 
-  /@milkdown/plugin-slash@7.19.1:
-    resolution: {integrity: sha512-F2bX87k1VngnTf5EasQJ0iZRzVW2cJl8D//IG/cQKnsoTutYVf0ZFY9egZ4rqU55r/9rl2qPZ2ymRGyB+lCUNw==}
+  /@milkdown/plugin-mdx@8.0.0(micromark@4.0.2):
+    resolution: {integrity: sha512-r3o4n/NgCsM9Jvioq7o0GYmBTG4n2FusnNgElw7iwqIDyeZVzf6GwsGfs9cxXopfQ3bmYOGIMaA8Xx5bLSFR2w==}
+    dependencies:
+      '@milkdown/core': 8.0.0
+      '@milkdown/ctx': 8.0.0
+      '@milkdown/preset-commonmark': 8.0.0(micromark@4.0.2)
+      '@milkdown/prose': 8.0.0
+      '@milkdown/transformer': 8.0.0
+      '@milkdown/utils': 8.0.0
+      remark-mdx: 3.2.0
+      unist-util-visit-parents: 6.0.1
+    transitivePeerDependencies:
+      - '@types/mdast'
+      - micromark
+      - micromark-util-types
+      - supports-color
+    dev: false
+
+  /@milkdown/plugin-slash@8.0.0:
+    resolution: {integrity: sha512-mThSzMEl+6yiIoK7cwmncisi6RQYqEyYELuwHvh1Qyrz2COFYWqj2RkbOuylL9odfEWwJw4GKnQ3NozqGzfl9Q==}
     dependencies:
       '@floating-ui/dom': 1.7.1
-      '@milkdown/ctx': 7.19.1
-      '@milkdown/prose': 7.19.1
-      '@milkdown/utils': 7.19.1
+      '@milkdown/ctx': 8.0.0
+      '@milkdown/prose': 8.0.0
+      '@milkdown/utils': 8.0.0
       '@types/lodash-es': 4.17.12
       lodash-es: 4.17.21
     transitivePeerDependencies:
       - supports-color
     dev: false
 
-  /@milkdown/plugin-tooltip@7.19.1:
-    resolution: {integrity: sha512-rU5hE+EkNj4RjH7CsRyGrc6iqqb5YVnozhxVvEpA2b9arVr+fH1taouzprq/E4sZVbGasS5uUkJH+yqsFn+Hkw==}
+  /@milkdown/plugin-streaming@8.0.0:
+    resolution: {integrity: sha512-DXMzYs83vxMQQPqiAZ2PPr5oOdx0nxFGMaI603TCbRqDxPAVgvTbpNeX0ipD1Jw5tO5Q/ahUjuX9JsQdNhyg/Q==}
+    dependencies:
+      '@milkdown/core': 8.0.0
+      '@milkdown/ctx': 8.0.0
+      '@milkdown/plugin-diff': 8.0.0
+      '@milkdown/prose': 8.0.0
+      '@milkdown/utils': 8.0.0
+    transitivePeerDependencies:
+      - supports-color
+    dev: false
+
+  /@milkdown/plugin-tooltip@8.0.0:
+    resolution: {integrity: sha512-lzYZTEAHJetEijm7FT89q5aNlNQfoRy17REscbS3KUpdvnK3FbdLF3FE2UJeAccD+wVrv1+nM2e3LtMoAu1KNw==}
     dependencies:
       '@floating-ui/dom': 1.7.1
-      '@milkdown/ctx': 7.19.1
-      '@milkdown/prose': 7.19.1
-      '@milkdown/utils': 7.19.1
+      '@milkdown/ctx': 8.0.0
+      '@milkdown/prose': 8.0.0
+      '@milkdown/utils': 8.0.0
       '@types/lodash-es': 4.17.12
       lodash-es: 4.17.21
     transitivePeerDependencies:
       - supports-color
     dev: false
 
-  /@milkdown/plugin-trailing@7.19.1:
-    resolution: {integrity: sha512-1tJqWJSLCPZlv1P9CEpgGlnn/0jnmXxUbHjVFn2t5fq7x3bv/waVRIyzKXa8wtqD+9b6+a1Q9arxBD4AL9LTqQ==}
+  /@milkdown/plugin-trailing@8.0.0:
+    resolution: {integrity: sha512-DpB9oqS2aFkSqgADrgWya80KKA2g5H7HQR4IAa/fkNUbFFuRej1x8QJ3ppCIn9lGxOqu3A0zzbD39Qr7brXaSQ==}
     dependencies:
-      '@milkdown/ctx': 7.19.1
-      '@milkdown/prose': 7.19.1
-      '@milkdown/utils': 7.19.1
+      '@milkdown/core': 8.0.0
+      '@milkdown/ctx': 8.0.0
+      '@milkdown/prose': 8.0.0
+      '@milkdown/utils': 8.0.0
     transitivePeerDependencies:
       - supports-color
     dev: false
 
-  /@milkdown/plugin-upload@7.19.1:
-    resolution: {integrity: sha512-TJoxd0vuIHGM25aoR6r4VGxsTQacukXL6KBjDlPCp9mU17bBftp1CKACMm8YmeeuyEBUIdBdWkKZgQhgmbJ/YA==}
+  /@milkdown/plugin-upload@8.0.0:
+    resolution: {integrity: sha512-3e0rwLSxtP7HNH6EsoYcBE7Yg6so/FFcMvKGMX5jjB5XpXqhtLVk623XJ6TL72ItaRXypNdcNdB5juiv+HDy7g==}
     dependencies:
-      '@milkdown/core': 7.19.1
-      '@milkdown/ctx': 7.19.1
-      '@milkdown/exception': 7.19.1
-      '@milkdown/prose': 7.19.1
-      '@milkdown/utils': 7.19.1
+      '@milkdown/core': 8.0.0
+      '@milkdown/ctx': 8.0.0
+      '@milkdown/exception': 8.0.0
+      '@milkdown/prose': 8.0.0
+      '@milkdown/utils': 8.0.0
     transitivePeerDependencies:
       - supports-color
     dev: false
 
-  /@milkdown/preset-commonmark@7.19.1:
-    resolution: {integrity: sha512-7X7RBlcII0AmagYBDGI8BGakTXDWCzxIJVYC4BxfJIg0w+2lYMN0F924vg5Hp6E6ZOuR3A2aEyiwJ1I8ttEHCQ==}
+  /@milkdown/preset-commonmark@8.0.0(micromark@4.0.2):
+    resolution: {integrity: sha512-AncwmHM3FaFyNUyoPRWZWIDLrmj3M0xvk5nUvR26zav2PFS1YQR6iVMosKvV3VOJbdZbWj2kLxc242J8JIuNdw==}
     dependencies:
-      '@milkdown/core': 7.19.1
-      '@milkdown/ctx': 7.19.1
-      '@milkdown/exception': 7.19.1
-      '@milkdown/prose': 7.19.1
-      '@milkdown/transformer': 7.19.1
-      '@milkdown/utils': 7.19.1
+      '@milkdown/core': 8.0.0
+      '@milkdown/ctx': 8.0.0
+      '@milkdown/exception': 8.0.0
+      '@milkdown/prose': 8.0.0
+      '@milkdown/transformer': 8.0.0
+      '@milkdown/utils': 8.0.0
+      mdast-util-from-markdown: 2.0.2
+      mdast-util-to-markdown: 2.2.6
+      mdast-util-to-markdown-cjk-friendly: 1.0.4(mdast-util-to-markdown@2.2.6)
+      micromark-extension-cjk-friendly: 2.0.4(micromark@4.0.2)
       remark-inline-links: 7.0.0
       unist-util-visit: 5.0.0
       unist-util-visit-parents: 6.0.1
     transitivePeerDependencies:
+      - '@types/mdast'
+      - micromark
+      - micromark-util-types
       - supports-color
     dev: false
 
-  /@milkdown/preset-gfm@7.19.1:
-    resolution: {integrity: sha512-GhigiYE1owuAjzcee4QaZraBWhGFayhERL424jr2QAC5zHTRsfeb/kxhZ8NgZ8eC2385impmN6JEr4eogQpjIw==}
+  /@milkdown/preset-gfm@8.0.0(micromark@4.0.2):
+    resolution: {integrity: sha512-OEo+9oIoq5yHMqNT5iOpUWX2//qqbRacBbpile4YSh+zcekGimkrYk1HFdQ3Oj5UVGyOGA4qg4h+r1uyosH89w==}
     dependencies:
-      '@milkdown/core': 7.19.1
-      '@milkdown/ctx': 7.19.1
-      '@milkdown/exception': 7.19.1
-      '@milkdown/preset-commonmark': 7.19.1
-      '@milkdown/prose': 7.19.1
-      '@milkdown/transformer': 7.19.1
-      '@milkdown/utils': 7.19.1
+      '@milkdown/core': 8.0.0
+      '@milkdown/ctx': 8.0.0
+      '@milkdown/exception': 8.0.0
+      '@milkdown/preset-commonmark': 8.0.0(micromark@4.0.2)
+      '@milkdown/prose': 8.0.0
+      '@milkdown/transformer': 8.0.0
+      '@milkdown/utils': 8.0.0
       prosemirror-safari-ime-span: 1.0.2
       remark-gfm: 4.0.1
     transitivePeerDependencies:
+      - '@types/mdast'
+      - micromark
+      - micromark-util-types
       - supports-color
     dev: false
 
-  /@milkdown/prose@7.19.1:
-    resolution: {integrity: sha512-Yc76/T+cy2nzjpaQjDRbrcUq69DARouT7MjCP9rQjr55PoQQduZ7GF1QZpAprB5SQya0EM3HFL1PEgjpWl98LQ==}
+  /@milkdown/prose@8.0.0:
+    resolution: {integrity: sha512-ipB59m4PfzesHdpjLCTZQF1UFhbwf/jRAG+Kon0UI+w4ViehA9lXC8u8LSbiR5KzMrtIujhOqR3bAMAoiDke7A==}
     dependencies:
-      '@milkdown/exception': 7.19.1
-      prosemirror-changeset: 2.3.1
+      '@milkdown/exception': 8.0.0
+      prosemirror-changeset: 2.5.1
       prosemirror-commands: 1.7.1
       prosemirror-dropcursor: 1.8.2
       prosemirror-gapcursor: 1.4.0
@@ -1024,47 +1725,43 @@ packages:
       prosemirror-view: 1.41.3
     dev: false
 
-  /@milkdown/transformer@7.19.1:
-    resolution: {integrity: sha512-Gezu8Ds7/3HPw6Wi7VWcYuTJCzceFx+9l2TgDNiacWe0WNqVuVc/PWoBfZu1j9x4fVrGYSKBlHBErJMGqPceJQ==}
+  /@milkdown/transformer@8.0.0:
+    resolution: {integrity: sha512-rZT5+RUMg2/ux5YxKPsSbudVyTpQa2t6p9S7POaBL0eOCfa1ECxoWpJBqlnnw5lrYFoU6fY0N8Y6UUIuYQ4WMg==}
     dependencies:
-      '@milkdown/exception': 7.19.1
-      '@milkdown/prose': 7.19.1
+      '@milkdown/exception': 8.0.0
+      '@milkdown/prose': 8.0.0
+      mdast-util-phrasing: 4.1.0
+      mdast-util-to-markdown: 2.1.2
       remark: 15.0.1
+      remark-parse: 11.0.0
+      remark-stringify: 11.0.0
       unified: 11.0.5
     transitivePeerDependencies:
       - supports-color
     dev: false
 
-  /@milkdown/utils@7.19.1:
-    resolution: {integrity: sha512-OXstf0rIUfPStze9SdBK+4fJPhXL2EZnv6R5H10vxbdqWRAdtKB/uqIZnHePNww49Lz5+ClCdVybtoZ1vvZWaA==}
+  /@milkdown/utils@8.0.0:
+    resolution: {integrity: sha512-4WW5HqEo90lLe/vRZwjt9c2Q0VKxKlGMrsflwcoGJjzOo3MtWmjLyRyE3UePmlB9yqd/fZQyPpvBpMqqwgl5Fg==}
     dependencies:
-      '@milkdown/core': 7.19.1
-      '@milkdown/ctx': 7.19.1
-      '@milkdown/exception': 7.19.1
-      '@milkdown/prose': 7.19.1
-      '@milkdown/transformer': 7.19.1
-      nanoid: 5.1.5
+      '@milkdown/core': 8.0.0
+      '@milkdown/ctx': 8.0.0
+      '@milkdown/exception': 8.0.0
+      '@milkdown/prose': 8.0.0
+      '@milkdown/transformer': 8.0.0
+      nanoid: 6.0.2
     transitivePeerDependencies:
       - supports-color
     dev: false
 
-  /@milkdown/vue@7.19.1(@codemirror/language@6.11.1)(@codemirror/state@6.5.2)(@codemirror/view@6.37.2)(typescript@5.8.3)(vue@3.5.24):
-    resolution: {integrity: sha512-qZ79EWB395mRYe5bSAnkaoEJi8nemdFD0yJBnuamPiBjkHujfxZG6UaZRxX+HI9hk9L1PXOxIUhZECL9GkDMkg==}
+  /@milkdown/vue@8.0.0(vue@3.5.24):
+    resolution: {integrity: sha512-sq9fzPesNIxlAN+I1BksKyaLamLjOsf5sHGtyL0ENdUrU5SzQ/k4CwCxbNw2aUA0953U7XpnkKbsK6FiKRUQ6A==}
     peerDependencies:
       vue: ^3.0.0
     dependencies:
-      '@milkdown/crepe': 7.19.1(typescript@5.8.3)
-      '@milkdown/kit': 7.19.1(@codemirror/language@6.11.1)(@codemirror/state@6.5.2)(@codemirror/view@6.37.2)(typescript@5.8.3)
+      '@milkdown/core': 8.0.0
       vue: 3.5.24(typescript@5.8.3)
     transitivePeerDependencies:
-      - '@codemirror/language'
-      - '@codemirror/state'
-      - '@codemirror/view'
-      - prosemirror-model
-      - prosemirror-state
-      - prosemirror-view
       - supports-color
-      - typescript
     dev: false
 
   /@ocavue/utils@0.8.1:
@@ -1245,6 +1942,12 @@ packages:
       '@types/ms': 2.1.0
     dev: false
 
+  /@types/estree-jsx@1.0.5:
+    resolution: {integrity: sha512-52CcUVNFyfb1A2ALocQw/Dd1BQFNmSdkuC3BkZ6iqhdMfQz7JWOFRuJFloOzjk+6WijU56m9oKXFAXc7o3Towg==}
+    dependencies:
+      '@types/estree': 1.0.7
+    dev: false
+
   /@types/estree@1.0.7:
     resolution: {integrity: sha512-w28IoSUCJpidD/TGviZwwMJckNESJZXFu7NBZ5YJ4mEUnNraUn9Pm8HSZm/jDF1pDWYKspWE7oVphigUPRakIQ==}
     dev: false
@@ -1284,6 +1987,10 @@ packages:
     requiresBuild: true
     dev: false
     optional: true
+
+  /@types/unist@2.0.11:
+    resolution: {integrity: sha512-CmBKiL6NNo/OqgmMn95Fk9Whlp2mtvIv+KNpQKN2F4SjvrEesubTRWGYSg+BnWZOnlCaSTU1sMpsBOzgbYhnsA==}
+    dev: false
 
   /@types/unist@3.0.3:
     resolution: {integrity: sha512-ko/gIFJRv177XgZsZcBwnqJN5x/Gien8qNOn0D5bQU/zAzVf9Zt3BlcUiLqhV9y4ARk0GbT3tnUiPNgnTXzc/Q==}
@@ -1419,6 +2126,20 @@ packages:
     resolution: {integrity: sha512-9cwHL2EsJBdi8NY22pngYYWzkTDhld6fAD6jlaeloNGciNSJL6bLpbxVgXl96X00Jtc6YWQv96YA/0sxex/k1A==}
     dev: false
 
+  /acorn-jsx@5.3.2(acorn@8.19.2):
+    resolution: {integrity: sha512-rq9s+JNhf0IChjtDXxllJ7g41oZk5SlXtp0LHwyA5cejwn7vKmKp4pPri6YEePv2PU65sAsegbXtIinmDFDXgQ==}
+    peerDependencies:
+      acorn: ^6.0.0 || ^7.0.0 || ^8.0.0
+    dependencies:
+      acorn: 8.19.2
+    dev: false
+
+  /acorn@8.19.2:
+    resolution: {integrity: sha512-UlXz1bm+5jr58+6wbIbp2doUeFW8j+aQzLQjdP5o3jymYJ4GzQcYgqEKrMXG+4GSaQ3UB6pF6TmtxQwLmLq6gA==}
+    engines: {node: '>=0.4.0'}
+    hasBin: true
+    dev: false
+
   /alien-signals@1.0.13:
     resolution: {integrity: sha512-OGj9yyTnJEttvzhTUWuscOvtqxq5vrhF7vL9oS0xJ2mK0ItPYP1/y+vCFebfxoEyAz0++1AIwJ5CMr+Fk3nDmg==}
     dev: false
@@ -1441,8 +2162,20 @@ packages:
     resolution: {integrity: sha512-eyrF0jiFpY+3drT6383f1qhkbGsLSifNAjA61IUjZjmLCWjItY6LB9ft9YhoDgwfmclB2zhu51Lc7+95b8NRAg==}
     dev: false
 
+  /character-entities-html4@2.1.0:
+    resolution: {integrity: sha512-1v7fgQRj6hnSwFpq1Eu0ynr/CDEw0rXo2B61qXrLNdHZmPKgb7fqS1a2JwF0rISo9q77jDI8VMEHoApn8qDoZA==}
+    dev: false
+
+  /character-entities-legacy@3.0.0:
+    resolution: {integrity: sha512-RpPp0asT/6ufRm//AJVwpViZbGM/MkjQFxJccQRHmISF/22NBtsHqAWmL+/pmkPWoIUJdWyeVleTl1wydHATVQ==}
+    dev: false
+
   /character-entities@2.0.2:
     resolution: {integrity: sha512-shx7oQ0Awen/BRIdkjkvz54PnEEI/EjwXDSIZp86/KKdbafHh1Df/RYGBhn4hbe2+uKC9FnT5UCEdyPz3ai9hQ==}
+    dev: false
+
+  /character-reference-invalid@2.0.1:
+    resolution: {integrity: sha512-iBZ4F4wRbyORVsu0jPV7gXkOsGYjGHPmAyv+HiHG8gi5PtC9KI2j1+v8/tlibRvjoWX027ypmG/n0HtO5t7unw==}
     dev: false
 
   /clsx@2.1.1:
@@ -1460,6 +2193,11 @@ packages:
       '@codemirror/search': 6.5.11
       '@codemirror/state': 6.5.2
       '@codemirror/view': 6.37.2
+    dev: false
+
+  /commander@15.1.0:
+    resolution: {integrity: sha512-cgnQ88TRrWcC7pVq46RzJVRMktu3W2RcbnoidnfBsl1bmDCBwJS/udcIZpKoCrbAYYaCqsz1yZCVIgbIaU3ddQ==}
+    engines: {node: '>=22.12.0'}
     dev: false
 
   /commander@8.3.0:
@@ -1557,12 +2295,29 @@ packages:
     engines: {node: '>=12'}
     dev: false
 
+  /estree-util-is-identifier-name@3.0.0:
+    resolution: {integrity: sha512-hFtqIDZTIUZ9BXLb8y4pYGyk6+wekIivNVTcmvk8NoOh+VeRn5y6cEHzbURrWbfp1fIqdVipilzj+lfaadNZmg==}
+    dev: false
+
+  /estree-util-visit@2.0.0:
+    resolution: {integrity: sha512-m5KgiH85xAhhW8Wta0vShLcUvOsh3LLPI2YVwcbio1l7E09NTLL1EyMZFM1OyWowoH0skScNbhOPl4kcBgzTww==}
+    dependencies:
+      '@types/estree-jsx': 1.0.5
+      '@types/unist': 3.0.3
+    dev: false
+
   /estree-walker@2.0.2:
     resolution: {integrity: sha512-Rfkk/Mp/DL7JVje3u18FxFujQlTNR2q6QfMSMB7AvCBx91NGj/ba3kCfza0f6dVDbw7YlRf/nDrn7pQrCCyQ/w==}
     dev: false
 
   /extend@3.0.2:
     resolution: {integrity: sha512-fjquC59cD7CyW6urNXK0FBufkZcoiGG80wTuPujX590cB5Ttln20E2UB4S/WARVqhXffZl2LNgS+gQdPIIim/g==}
+    dev: false
+
+  /fault@2.0.1:
+    resolution: {integrity: sha512-WtySTkS4OKev5JtpHXnib4Gxiurzh5NCGvWrFaZ34m6JehfTUhKZvn9njTfw48t6JumVQOmrKqpmGcdwxnhqBQ==}
+    dependencies:
+      format: 0.2.2
     dev: false
 
   /fdir@6.4.6(picomatch@4.0.2):
@@ -1576,6 +2331,11 @@ packages:
       picomatch: 4.0.2
     dev: false
 
+  /format@0.2.2:
+    resolution: {integrity: sha512-wzsgA6WOq+09wrU1tsJ09udeR/YZRaeArL9e1wPbFg3GG2yDnC2ldKpxs4xunpFF9DgqCqOIra3bc1HWrJ37Ww==}
+    engines: {node: '>=0.4.x'}
+    dev: false
+
   /fsevents@2.3.3:
     resolution: {integrity: sha512-5xoDfX+fL7faATnagmWPpbFtwh/R77WmMMqqHGS65C3vvB0YHrgF+B1YmZ3441tMj5n63k0212XNoJwzlhffQw==}
     engines: {node: ^8.16.0 || ^10.6.0 || >=11.0.0}
@@ -1584,9 +2344,37 @@ packages:
     dev: false
     optional: true
 
+  /gemoji@8.1.0:
+    resolution: {integrity: sha512-HA4Gx59dw2+tn+UAa7XEV4ufUKI4fH1KgcbenVA9YKSj1QJTT0xh5Mwv5HMFNN3l2OtUe3ZIfuRwSyZS5pLIWw==}
+    dev: false
+
+  /get-east-asian-width@1.7.0:
+    resolution: {integrity: sha512-XjH1AECxf0giL2V1aU8vKyRR2ppRUb5c0EvT7zuJTokQ74bNo52zOtghqdWIqrhUD79fo3x0WfKZdOqxF6LG1Q==}
+    engines: {node: '>=18'}
+    dev: false
+
   /he@1.2.0:
     resolution: {integrity: sha512-F/1DnUGPopORZi0ni+CvrCgHQ5FyEAHRLSApuYWMmrbSwoN2Mn/7k+Gl38gJnR7yyDZk6WLXwiGod1JOWNDKGw==}
     hasBin: true
+    dev: false
+
+  /is-alphabetical@2.0.1:
+    resolution: {integrity: sha512-FWyyY60MeTNyeSRpkM2Iry0G9hpr7/9kD40mD/cGQEuilcZYS4okz8SN2Q6rLCJ8gbCt6fN+rC+6tMGS99LaxQ==}
+    dev: false
+
+  /is-alphanumerical@2.0.1:
+    resolution: {integrity: sha512-hmbYhX/9MUMF5uh7tOXyK/n0ZvWpad5caBA17GsC6vyuCqaWliRG5K1qS9inmUhEMaOBIW7/whAnSwveW/LtZw==}
+    dependencies:
+      is-alphabetical: 2.0.1
+      is-decimal: 2.0.1
+    dev: false
+
+  /is-decimal@2.0.1:
+    resolution: {integrity: sha512-AAB9hiomQs5DXWcRB1rqsxGUstbRroFOPPVAomNk/3XHR5JyEZChOyTWe2oayKnsSsr/kcGqF+z6yuH6HHpN0A==}
+    dev: false
+
+  /is-hexadecimal@2.0.1:
+    resolution: {integrity: sha512-DgZQp241c8oO6cA1SbTEWiXeoxV42vlcJxgH+B3hi1AiqqKruZR3ZGF8In3fj4+/y/7rHvlOZLZtgJ/4ttYGZg==}
     dev: false
 
   /is-plain-obj@4.1.0:
@@ -1599,6 +2387,13 @@ packages:
     hasBin: true
     dependencies:
       commander: 8.3.0
+    dev: false
+
+  /katex@0.19.8:
+    resolution: {integrity: sha512-LxT5l41WxAVoEok9I95H12lVeGjuij85b074nPZBCSM4oHrRjPI/XELAq6PcjaAIIYPcl1skt9IvHSHxsUuh8A==}
+    hasBin: true
+    dependencies:
+      commander: 15.1.0
     dev: false
 
   /lodash-es@4.17.21:
@@ -1651,6 +2446,19 @@ packages:
       micromark-util-symbol: 2.0.1
       micromark-util-types: 2.0.2
       unist-util-stringify-position: 4.0.0
+    transitivePeerDependencies:
+      - supports-color
+    dev: false
+
+  /mdast-util-frontmatter@2.0.1:
+    resolution: {integrity: sha512-LRqI9+wdgC25P0URIJY9vwocIzCcksduHQ9OF2joxQoyTNVduwLAFUzjoopuRJbJAReaKrNQKAZKL3uCMugWJA==}
+    dependencies:
+      '@types/mdast': 4.0.4
+      devlop: 1.1.0
+      escape-string-regexp: 5.0.0
+      mdast-util-from-markdown: 2.0.2
+      mdast-util-to-markdown: 2.1.2
+      micromark-extension-frontmatter: 2.0.0
     transitivePeerDependencies:
       - supports-color
     dev: false
@@ -1738,11 +2546,87 @@ packages:
       - supports-color
     dev: false
 
+  /mdast-util-mdx-expression@2.0.1:
+    resolution: {integrity: sha512-J6f+9hUp+ldTZqKRSg7Vw5V6MqjATc+3E4gf3CFNcuZNWD8XdyI6zQ8GqH7f8169MM6P7hMBRDVGnn7oHB9kXQ==}
+    dependencies:
+      '@types/estree-jsx': 1.0.5
+      '@types/hast': 3.0.4
+      '@types/mdast': 4.0.4
+      devlop: 1.1.0
+      mdast-util-from-markdown: 2.0.2
+      mdast-util-to-markdown: 2.1.2
+    transitivePeerDependencies:
+      - supports-color
+    dev: false
+
+  /mdast-util-mdx-jsx@3.2.2:
+    resolution: {integrity: sha512-/0FHaZMv2fSjIL3z/NYmXnQTSdzYyamPpI1BXpSCngTUqpSvMNIlERa26ABz+Z6UFQbrh3I5Yhzp448WZsPfMA==}
+    dependencies:
+      '@types/estree-jsx': 1.0.5
+      '@types/hast': 3.0.4
+      '@types/mdast': 4.0.4
+      '@types/unist': 3.0.3
+      ccount: 2.0.1
+      devlop: 1.1.0
+      mdast-util-from-markdown: 2.0.2
+      mdast-util-to-markdown: 2.1.2
+      parse-entities: 4.0.2
+      stringify-entities: 4.0.5
+      unist-util-stringify-position: 4.0.0
+      vfile-message: 4.0.2
+    transitivePeerDependencies:
+      - supports-color
+    dev: false
+
+  /mdast-util-mdx@3.0.0:
+    resolution: {integrity: sha512-JfbYLAW7XnYTTbUsmpu0kdBUVe+yKVJZBItEjwyYJiDJuZ9w4eeaqks4HQO+R7objWgS2ymV60GYpI14Ug554w==}
+    dependencies:
+      mdast-util-from-markdown: 2.0.2
+      mdast-util-mdx-expression: 2.0.1
+      mdast-util-mdx-jsx: 3.2.2
+      mdast-util-mdxjs-esm: 2.0.1
+      mdast-util-to-markdown: 2.1.2
+    transitivePeerDependencies:
+      - supports-color
+    dev: false
+
+  /mdast-util-mdxjs-esm@2.0.1:
+    resolution: {integrity: sha512-EcmOpxsZ96CvlP03NghtH1EsLtr0n9Tm4lPUJUBccV9RwUOneqSycg19n5HGzCf+10LozMRSObtVr3ee1WoHtg==}
+    dependencies:
+      '@types/estree-jsx': 1.0.5
+      '@types/hast': 3.0.4
+      '@types/mdast': 4.0.4
+      devlop: 1.1.0
+      mdast-util-from-markdown: 2.0.2
+      mdast-util-to-markdown: 2.1.2
+    transitivePeerDependencies:
+      - supports-color
+    dev: false
+
   /mdast-util-phrasing@4.1.0:
     resolution: {integrity: sha512-TqICwyvJJpBwvGAMZjj4J2n0X8QWp21b9l0o7eXyVJ25YNWYbJDVIyD1bZXE6WtV6RmKJVYmQAKWa0zWOABz2w==}
     dependencies:
       '@types/mdast': 4.0.4
       unist-util-is: 6.0.0
+    dev: false
+
+  /mdast-util-to-markdown-cjk-friendly@1.0.4(mdast-util-to-markdown@2.2.6):
+    resolution: {integrity: sha512-k/nhXeb9cZev+rmm4F4QYY9/99AC7BMTB0Zc0vWM9Ch5lY1sXcX0gsv2l5ys+KUGswHyUf+AkUjVCQgcrCUlug==}
+    engines: {node: '>=18'}
+    peerDependencies:
+      '@types/mdast': '*'
+      mdast-util-to-markdown: ^2.1.3
+    peerDependenciesMeta:
+      '@types/mdast':
+        optional: true
+    dependencies:
+      mdast-util-to-markdown: 2.2.6
+      micromark-extension-cjk-friendly-util: 3.0.2
+      micromark-util-character: 2.1.1
+      micromark-util-classify-character: 2.0.1
+      micromark-util-html-tag-name: 2.0.1
+    transitivePeerDependencies:
+      - micromark-util-types
     dev: false
 
   /mdast-util-to-markdown@2.1.2:
@@ -1759,10 +2643,70 @@ packages:
       zwitch: 2.0.4
     dev: false
 
+  /mdast-util-to-markdown@2.2.6:
+    resolution: {integrity: sha512-GDbyC4afP2aT/HEji0xCZw2EC3rx38tYMXPPM9nMPEVd9VF1876GjqxxIgne6IwrmywDRbMv4p1+uBNrmmAROA==}
+    dependencies:
+      '@types/mdast': 4.0.4
+      '@types/unist': 3.0.3
+      longest-streak: 3.1.0
+      mdast-util-phrasing: 4.1.0
+      mdast-util-to-string: 4.0.0
+      micromark-util-character: 2.1.1
+      micromark-util-classify-character: 2.0.1
+      micromark-util-decode-string: 2.0.1
+      micromark-util-html-tag-name: 2.0.1
+      unist-util-visit: 5.0.0
+      zwitch: 2.0.4
+    dev: false
+
   /mdast-util-to-string@4.0.0:
     resolution: {integrity: sha512-0H44vDimn51F0YwvxSJSm0eCDOJTRlmN0R1yBh4HLj9wiV1Dn0QoXGbvFAWj2hSItVTlCmBF1hqKlIyUBVFLPg==}
     dependencies:
       '@types/mdast': 4.0.4
+    dev: false
+
+  /mermaid@13.0.0:
+    resolution: {integrity: sha512-0Uk8PJOpT+swi1Pl+tuja0rpeBFNpC8KXNQwFqyBvggxR3ywmM6fA4JJDSJCTjFvPHSjlly7dsuedjHZR4GGIQ==}
+    engines: {node: '>=20'}
+    hasBin: true
+    dependencies:
+      '@mermaid-js/core': 13.0.0
+      '@mermaid-js/diagram-agentflow': 13.0.0(@mermaid-js/core@13.0.0)(@mermaid-js/shared@13.0.0)
+      '@mermaid-js/diagram-architecture': 13.0.0(@mermaid-js/core@13.0.0)(@mermaid-js/shared@13.0.0)
+      '@mermaid-js/diagram-block': 13.0.0(@mermaid-js/core@13.0.0)(@mermaid-js/shared@13.0.0)
+      '@mermaid-js/diagram-c4': 13.0.0(@mermaid-js/core@13.0.0)(@mermaid-js/shared@13.0.0)
+      '@mermaid-js/diagram-class': 13.0.0(@mermaid-js/core@13.0.0)(@mermaid-js/shared@13.0.0)
+      '@mermaid-js/diagram-cynefin': 13.0.0(@mermaid-js/core@13.0.0)(@mermaid-js/shared@13.0.0)
+      '@mermaid-js/diagram-er': 13.0.0(@mermaid-js/core@13.0.0)(@mermaid-js/shared@13.0.0)
+      '@mermaid-js/diagram-eventmodeling': 13.0.0(@mermaid-js/core@13.0.0)(@mermaid-js/shared@13.0.0)
+      '@mermaid-js/diagram-flowchart': 13.0.0(@mermaid-js/core@13.0.0)(@mermaid-js/shared@13.0.0)
+      '@mermaid-js/diagram-gantt': 13.0.0(@mermaid-js/core@13.0.0)(@mermaid-js/shared@13.0.0)
+      '@mermaid-js/diagram-gitgraph': 13.0.0(@mermaid-js/core@13.0.0)(@mermaid-js/shared@13.0.0)
+      '@mermaid-js/diagram-info': 13.0.0(@mermaid-js/core@13.0.0)(@mermaid-js/shared@13.0.0)
+      '@mermaid-js/diagram-ishikawa': 13.0.0(@mermaid-js/core@13.0.0)(@mermaid-js/shared@13.0.0)
+      '@mermaid-js/diagram-journey': 13.0.0(@mermaid-js/core@13.0.0)(@mermaid-js/shared@13.0.0)
+      '@mermaid-js/diagram-json': 13.0.0(@mermaid-js/core@13.0.0)(@mermaid-js/shared@13.0.0)
+      '@mermaid-js/diagram-kanban': 13.0.0(@mermaid-js/core@13.0.0)(@mermaid-js/shared@13.0.0)
+      '@mermaid-js/diagram-mindmap': 13.0.0(@mermaid-js/core@13.0.0)(@mermaid-js/shared@13.0.0)
+      '@mermaid-js/diagram-packet': 13.0.0(@mermaid-js/core@13.0.0)(@mermaid-js/shared@13.0.0)
+      '@mermaid-js/diagram-pie': 13.0.0(@mermaid-js/core@13.0.0)(@mermaid-js/shared@13.0.0)
+      '@mermaid-js/diagram-quadrant': 13.0.0(@mermaid-js/core@13.0.0)(@mermaid-js/shared@13.0.0)
+      '@mermaid-js/diagram-radar': 13.0.0(@mermaid-js/core@13.0.0)(@mermaid-js/shared@13.0.0)
+      '@mermaid-js/diagram-railroad': 13.0.0(@mermaid-js/core@13.0.0)(@mermaid-js/shared@13.0.0)
+      '@mermaid-js/diagram-requirement': 13.0.0(@mermaid-js/core@13.0.0)(@mermaid-js/shared@13.0.0)
+      '@mermaid-js/diagram-sankey': 13.0.0(@mermaid-js/core@13.0.0)(@mermaid-js/shared@13.0.0)
+      '@mermaid-js/diagram-sequence': 13.0.0(@mermaid-js/core@13.0.0)(@mermaid-js/shared@13.0.0)
+      '@mermaid-js/diagram-state': 13.0.0(@mermaid-js/core@13.0.0)(@mermaid-js/shared@13.0.0)
+      '@mermaid-js/diagram-timeline': 13.0.0(@mermaid-js/core@13.0.0)(@mermaid-js/shared@13.0.0)
+      '@mermaid-js/diagram-treemap': 13.0.0(@mermaid-js/core@13.0.0)(@mermaid-js/shared@13.0.0)
+      '@mermaid-js/diagram-treeview': 13.0.0(@mermaid-js/core@13.0.0)(@mermaid-js/shared@13.0.0)
+      '@mermaid-js/diagram-usecase': 13.0.0(@mermaid-js/core@13.0.0)(@mermaid-js/shared@13.0.0)
+      '@mermaid-js/diagram-venn': 13.0.0(@mermaid-js/core@13.0.0)(@mermaid-js/shared@13.0.0)
+      '@mermaid-js/diagram-wardley': 13.0.0(@mermaid-js/core@13.0.0)(@mermaid-js/shared@13.0.0)
+      '@mermaid-js/diagram-xychart': 13.0.0(@mermaid-js/core@13.0.0)(@mermaid-js/shared@13.0.0)
+      '@mermaid-js/diagram-zenuml': 13.0.0(@mermaid-js/core@13.0.0)(@mermaid-js/shared@13.0.0)
+      '@mermaid-js/mermaid-base': 13.0.0
+      '@mermaid-js/shared': 13.0.0(@mermaid-js/core@13.0.0)
     dev: false
 
   /micromark-core-commonmark@2.0.3:
@@ -1782,6 +2726,47 @@ packages:
       micromark-util-normalize-identifier: 2.0.1
       micromark-util-resolve-all: 2.0.1
       micromark-util-subtokenize: 2.1.0
+      micromark-util-symbol: 2.0.1
+      micromark-util-types: 2.0.2
+    dev: false
+
+  /micromark-extension-cjk-friendly-util@3.0.2:
+    resolution: {integrity: sha512-GF0JkMC+C4xptOjA9Gat+Aoik7tfPU6uUnqWEnXzyrEJh8jg9meo+hcerMe7Q10zIU29YHzopIs4Q0MgpeUgPg==}
+    engines: {node: '>=18'}
+    peerDependencies:
+      micromark-util-types: '*'
+    peerDependenciesMeta:
+      micromark-util-types:
+        optional: true
+    dependencies:
+      get-east-asian-width: 1.7.0
+      micromark-util-character: 2.1.1
+      micromark-util-symbol: 2.0.1
+    dev: false
+
+  /micromark-extension-cjk-friendly@2.0.4(micromark@4.0.2):
+    resolution: {integrity: sha512-yPqIkFZeD4Pz2Gf18jatZIjSn1nzZGjBCKe76GUcV6CqUdGyE3odDpLGxMQJimXapGepffE4lbEhQaC4UPZ6EQ==}
+    engines: {node: '>=18'}
+    peerDependencies:
+      micromark: ^4.0.0
+      micromark-util-types: ^2.0.0
+    peerDependenciesMeta:
+      micromark-util-types:
+        optional: true
+    dependencies:
+      devlop: 1.1.0
+      micromark: 4.0.2
+      micromark-extension-cjk-friendly-util: 3.0.2
+      micromark-util-chunked: 2.0.1
+      micromark-util-resolve-all: 2.0.1
+      micromark-util-symbol: 2.0.1
+    dev: false
+
+  /micromark-extension-frontmatter@2.0.0:
+    resolution: {integrity: sha512-C4AkuM3dA58cgZha7zVnuVxBhDsbttIMiytjgsM2XbHAB2faRVaHRle40558FBN+DJcrLNCoqG5mlrpdU4cRtg==}
+    dependencies:
+      fault: 2.0.1
+      micromark-util-character: 2.1.1
       micromark-util-symbol: 2.0.1
       micromark-util-types: 2.0.2
     dev: false
@@ -1870,6 +2855,67 @@ packages:
       micromark-util-types: 2.0.2
     dev: false
 
+  /micromark-extension-mdx-expression@3.0.1:
+    resolution: {integrity: sha512-dD/ADLJ1AeMvSAKBwO22zG22N4ybhe7kFIZ3LsDI0GlsNr2A3KYxb0LdC1u5rj4Nw+CHKY0RVdnHX8vj8ejm4Q==}
+    dependencies:
+      '@types/estree': 1.0.7
+      devlop: 1.1.0
+      micromark-factory-mdx-expression: 2.0.3
+      micromark-factory-space: 2.0.1
+      micromark-util-character: 2.1.1
+      micromark-util-events-to-acorn: 2.0.3
+      micromark-util-symbol: 2.0.1
+      micromark-util-types: 2.0.2
+    dev: false
+
+  /micromark-extension-mdx-jsx@3.0.2:
+    resolution: {integrity: sha512-e5+q1DjMh62LZAJOnDraSSbDMvGJ8x3cbjygy2qFEi7HCeUT4BDKCvMozPozcD6WmOt6sVvYDNBKhFSz3kjOVQ==}
+    dependencies:
+      '@types/estree': 1.0.7
+      devlop: 1.1.0
+      estree-util-is-identifier-name: 3.0.0
+      micromark-factory-mdx-expression: 2.0.3
+      micromark-factory-space: 2.0.1
+      micromark-util-character: 2.1.1
+      micromark-util-events-to-acorn: 2.0.3
+      micromark-util-symbol: 2.0.1
+      micromark-util-types: 2.0.2
+      vfile-message: 4.0.2
+    dev: false
+
+  /micromark-extension-mdx-md@2.0.0:
+    resolution: {integrity: sha512-EpAiszsB3blw4Rpba7xTOUptcFeBFi+6PY8VnJ2hhimH+vCQDirWgsMpz7w1XcZE7LVrSAUGb9VJpG9ghlYvYQ==}
+    dependencies:
+      micromark-util-types: 2.0.2
+    dev: false
+
+  /micromark-extension-mdxjs-esm@3.0.0:
+    resolution: {integrity: sha512-DJFl4ZqkErRpq/dAPyeWp15tGrcrrJho1hKK5uBS70BCtfrIFg81sqcTVu3Ta+KD1Tk5vAtBNElWxtAa+m8K9A==}
+    dependencies:
+      '@types/estree': 1.0.7
+      devlop: 1.1.0
+      micromark-core-commonmark: 2.0.3
+      micromark-util-character: 2.1.1
+      micromark-util-events-to-acorn: 2.0.3
+      micromark-util-symbol: 2.0.1
+      micromark-util-types: 2.0.2
+      unist-util-position-from-estree: 2.0.0
+      vfile-message: 4.0.2
+    dev: false
+
+  /micromark-extension-mdxjs@3.0.0:
+    resolution: {integrity: sha512-A873fJfhnJ2siZyUrJ31l34Uqwy4xIFmvPY1oj+Ean5PHcPBYzEsvqvWGaWcfEIr11O5Dlw3p2y0tZWpKHDejQ==}
+    dependencies:
+      acorn: 8.19.2
+      acorn-jsx: 5.3.2(acorn@8.19.2)
+      micromark-extension-mdx-expression: 3.0.1
+      micromark-extension-mdx-jsx: 3.0.2
+      micromark-extension-mdx-md: 2.0.0
+      micromark-extension-mdxjs-esm: 3.0.0
+      micromark-util-combine-extensions: 2.0.1
+      micromark-util-types: 2.0.2
+    dev: false
+
   /micromark-factory-destination@2.0.1:
     resolution: {integrity: sha512-Xe6rDdJlkmbFRExpTOmRj9N3MaWmbAgdpSrBQvCFqhezUn4AHqJHbaEnfbVYYiexVSs//tqOdY/DxhjdCiJnIA==}
     dependencies:
@@ -1885,6 +2931,20 @@ packages:
       micromark-util-character: 2.1.1
       micromark-util-symbol: 2.0.1
       micromark-util-types: 2.0.2
+    dev: false
+
+  /micromark-factory-mdx-expression@2.0.3:
+    resolution: {integrity: sha512-kQnEtA3vzucU2BkrIa8/VaSAsP+EJ3CKOvhMuJgOEGg9KDC6OAY6nSnNDVRiVNRqj7Y4SlSzcStaH/5jge8JdQ==}
+    dependencies:
+      '@types/estree': 1.0.7
+      devlop: 1.1.0
+      micromark-factory-space: 2.0.1
+      micromark-util-character: 2.1.1
+      micromark-util-events-to-acorn: 2.0.3
+      micromark-util-symbol: 2.0.1
+      micromark-util-types: 2.0.2
+      unist-util-position-from-estree: 2.0.0
+      vfile-message: 4.0.2
     dev: false
 
   /micromark-factory-space@2.0.1:
@@ -1957,6 +3017,18 @@ packages:
 
   /micromark-util-encode@2.0.1:
     resolution: {integrity: sha512-c3cVx2y4KqUnwopcO9b/SCdo2O67LwJJ/UyqGfbigahfegL9myoEFoDYZgkT7f36T0bLrM9hZTAaAyH+PCAXjw==}
+    dev: false
+
+  /micromark-util-events-to-acorn@2.0.3:
+    resolution: {integrity: sha512-jmsiEIiZ1n7X1Rr5k8wVExBQCg5jy4UXVADItHmNk1zkwEVhBuIUKRu3fqv+hs4nxLISi2DQGlqIOGiFxgbfHg==}
+    dependencies:
+      '@types/estree': 1.0.7
+      '@types/unist': 3.0.3
+      devlop: 1.1.0
+      estree-util-visit: 2.0.0
+      micromark-util-symbol: 2.0.1
+      micromark-util-types: 2.0.2
+      vfile-message: 4.0.2
     dev: false
 
   /micromark-util-html-tag-name@2.0.1:
@@ -2045,14 +3117,26 @@ packages:
     hasBin: true
     dev: false
 
-  /nanoid@5.1.5:
-    resolution: {integrity: sha512-Ir/+ZpE9fDsNH0hQ3C68uyThDXzYcim2EqcZ8zn8Chtt1iylPT9xXJB0kPCnqzgcEGikO9RxSrh63MsmVCU7Fw==}
-    engines: {node: ^18 || >=20}
+  /nanoid@6.0.2:
+    resolution: {integrity: sha512-hIvVOb9Qr1p/9CNNLOe0OlWvgx/ziTsVwKN/GDSsuArN2K0wDiafP3s0SWmsm7o2BdnyS8Z9Z64NFBUbn6ziBg==}
+    engines: {node: ^22 || ^24 || >=26}
     hasBin: true
     dev: false
 
   /orderedmap@2.1.1:
     resolution: {integrity: sha512-TvAWxi0nDe1j/rtMcWcIj94+Ffe6n7zhow33h40SKxmsmozs6dz/e+EajymfoFcHd7sxNn8yHM8839uixMOV6g==}
+    dev: false
+
+  /parse-entities@4.0.2:
+    resolution: {integrity: sha512-GG2AQYWoLgL877gQIKeRPGO1xF9+eG1ujIb5soS5gPvLQ1y2o8FL90w2QWNdf9I361Mpp7726c+lj3U0qK1uGw==}
+    dependencies:
+      '@types/unist': 2.0.11
+      character-entities-legacy: 3.0.0
+      character-reference-invalid: 2.0.1
+      decode-named-character-reference: 1.2.0
+      is-alphanumerical: 2.0.1
+      is-decimal: 2.0.1
+      is-hexadecimal: 2.0.1
     dev: false
 
   /path-browserify@1.0.1:
@@ -2077,8 +3161,8 @@ packages:
       source-map-js: 1.2.1
     dev: false
 
-  /prosemirror-changeset@2.3.1:
-    resolution: {integrity: sha512-j0kORIBm8ayJNl3zQvD1TTPHJX3g042et6y/KQhZhnPrruO8exkTgG8X+NRpj7kIyMMEx74Xb3DyMIBtO0IKkQ==}
+  /prosemirror-changeset@2.5.1:
+    resolution: {integrity: sha512-QsFXLikkQypTLW06j62tH8Yzukw7CbSZJ17CnEuz/9zMDFlCB/riQcXXBHqS6P/ApQ9n91kNcbqd0zjAQFHEkg==}
     dependencies:
       prosemirror-transform: 1.10.5
     dev: false
@@ -2208,6 +3292,25 @@ packages:
         optional: true
     dev: false
 
+  /remark-frontmatter@5.0.0:
+    resolution: {integrity: sha512-XTFYvNASMe5iPN0719nPrdItC9aU0ssC4v14mH1BCi1u0n1gAocqcujWUrByftZTbLhRtiKRyjYTSIOcr69UVQ==}
+    dependencies:
+      '@types/mdast': 4.0.4
+      mdast-util-frontmatter: 2.0.1
+      micromark-extension-frontmatter: 2.0.0
+      unified: 11.0.5
+    transitivePeerDependencies:
+      - supports-color
+    dev: false
+
+  /remark-gemoji@8.0.0:
+    resolution: {integrity: sha512-/fL9rc72FYwFGtOKcT+QeQdx9Q9t5v4N6KLXSDOTEgaedzK85I9judBqB2eqz+g4b0ERMejlwSOuPK+wket6aA==}
+    dependencies:
+      '@types/mdast': 4.0.4
+      gemoji: 8.1.0
+      mdast-util-find-and-replace: 3.0.2
+    dev: false
+
   /remark-gfm@4.0.1:
     resolution: {integrity: sha512-1quofZ2RQ9EWdeN34S79+KExV1764+wCUGop5CPL1WGdD0ocPpu91lzPGbwWMECpEpd42kJGQwzRfyov9j4yNg==}
     dependencies:
@@ -2236,6 +3339,15 @@ packages:
       mdast-util-math: 3.0.0
       micromark-extension-math: 3.1.0
       unified: 11.0.5
+    transitivePeerDependencies:
+      - supports-color
+    dev: false
+
+  /remark-mdx@3.2.0:
+    resolution: {integrity: sha512-FVeitgO1LXuJEzBS5gTloAaXCV4kXAbQbAa4W5jRrP/m1dMBoe9b2WP6NGqT6XGoreFI48/xsfPAaWtCrBYfwA==}
+    dependencies:
+      mdast-util-mdx: 3.0.0
+      micromark-extension-mdxjs: 3.0.0
     transitivePeerDependencies:
       - supports-color
     dev: false
@@ -2309,6 +3421,13 @@ packages:
     engines: {node: '>=0.10.0'}
     dev: false
 
+  /stringify-entities@4.0.5:
+    resolution: {integrity: sha512-jNuI2fNNw5ecxrWmgm90R3iH0Kc/94AQwoQWoSUYphWzvmUA2pjFG34H56Z7Z3FkvH3FpYwwewKAa97oQnPFhw==}
+    dependencies:
+      character-entities-html4: 2.1.0
+      character-entities-legacy: 3.0.0
+    dev: false
+
   /style-mod@4.1.2:
     resolution: {integrity: sha512-wnD1HyVqpJUI2+eKZ+eo1UwghftP6yuFheBqqe+bWCotBjC2K1YnteJILRMs3SM4V/0dLEW1SC27MWP5y+mwmw==}
     dev: false
@@ -2345,6 +3464,12 @@ packages:
 
   /unist-util-is@6.0.0:
     resolution: {integrity: sha512-2qCTHimwdxLfz+YzdGfkqNlH0tLi9xjTnHddPmJwtIG9MGsdbutfTc4P+haPD7l7Cjxf/WZj+we5qfVPvvxfYw==}
+    dependencies:
+      '@types/unist': 3.0.3
+    dev: false
+
+  /unist-util-position-from-estree@2.0.0:
+    resolution: {integrity: sha512-KaFVRjoqLyF6YXCbVLNad/eS4+OfPQQn2yOd7zF/h5T/CSL2v8NpN6a5TPvtbXthAGw5nG+PuTtq+DdIZr+cRQ==}
     dependencies:
       '@types/unist': 3.0.3
     dev: false
@@ -2474,6 +3599,12 @@ packages:
 
   /w3c-keyname@2.2.8:
     resolution: {integrity: sha512-dpojBhNsCNN7T82Tm7k26A6G9ML3NkhDsnw9n/eoxSRlVBB4CEtIQ/KTCLI2Fwf3ataSXRhYFkQi3SlnFwPvPQ==}
+    dev: false
+
+  /yaml@2.9.1:
+    resolution: {integrity: sha512-3NxN8+78OdzbT7C/WjGsyfPAtJaN3FNDsWxv7Y7mcDsT/oOmgW8BpyQQFFBnvZE3j9Y2Sdz1ULFLezL7Eb2yFw==}
+    engines: {node: '>= 14.6'}
+    hasBin: true
     dev: false
 
   /zwitch@2.0.4:

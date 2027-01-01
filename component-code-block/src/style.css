@@ -110,12 +110,6 @@
     background: cornsilk;
   }
 
-  .language-list-item .leading,
-  .language-list-item .leading svg {
-    width: 16px;
-    height: 16px;
-  }
-
   .list-wrapper {
     padding-top: 20px;
   }

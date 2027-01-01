@@ -150,6 +150,12 @@ A example for using react to render block plugin.
 
 A example for using vue to render block plugin.
 
+## Vanilla Diff
+
+[![Open in StackBlitz](https://developer.stackblitz.com/img/open_in_stackblitz.svg)](https://stackblitz.com/github/Milkdown/examples/tree/main/vanilla-diff)
+
+An example for using the diff plugin to review the changes between two markdown documents.
+
 # Components
 
 ## Link Tooltip
@@ -202,6 +208,36 @@ A example for using crepe editor, which is a markdown editor based on Milkdown.
 
 A example for using crepe editor builder, which is a markdown editor based on Milkdown.
 This example shows how to use crepe and only pick some features.
+
+## Crepe AI
+
+[![Open in StackBlitz](https://developer.stackblitz.com/img/open_in_stackblitz.svg)](https://stackblitz.com/github/Milkdown/examples/tree/main/editor-crepe-ai)
+
+An example for using the AI feature of crepe. The output streams into a review, and the user accepts or rejects each change.
+
+## Crepe Collab
+
+[![Open in StackBlitz](https://developer.stackblitz.com/img/open_in_stackblitz.svg)](https://stackblitz.com/github/Milkdown/examples/tree/main/editor-crepe-collab)
+
+An example for using the collab feature of crepe with yjs. Two editors on one page share a document.
+
+## Crepe MDX
+
+[![Open in StackBlitz](https://developer.stackblitz.com/img/open_in_stackblitz.svg)](https://stackblitz.com/github/Milkdown/examples/tree/main/editor-crepe-mdx)
+
+An example for using the MDX feature of crepe to edit documents with custom components.
+
+## Crepe Mermaid
+
+[![Open in StackBlitz](https://developer.stackblitz.com/img/open_in_stackblitz.svg)](https://stackblitz.com/github/Milkdown/examples/tree/main/editor-crepe-mermaid)
+
+An example for using the mermaid feature of crepe to draw diagrams in code blocks.
+
+## Crepe Emoji
+
+[![Open in StackBlitz](https://developer.stackblitz.com/img/open_in_stackblitz.svg)](https://stackblitz.com/github/Milkdown/examples/tree/main/editor-crepe-emoji)
+
+An example for using the emoji feature of crepe. It replaces shortcodes and suggests emoji after a colon.
 
 # License
 

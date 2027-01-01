@@ -1,0 +1,38 @@
+.toolbar {
+  display: flex;
+  gap: 8px;
+  padding: 16px;
+}
+
+.toolbar button,
+.milkdown-diff-controls button {
+  padding: 2px 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  background: white;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.milkdown-diff-removed {
+  background: #fde8e8;
+  color: #b91c1c;
+  text-decoration: line-through;
+}
+
+.milkdown-diff-added {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.milkdown-diff-added-block {
+  margin: 8px 0;
+  padding: 4px 12px;
+  border-left: 3px solid #22c55e;
+}
+
+.milkdown-diff-controls {
+  display: inline-flex;
+  gap: 4px;
+  margin: 0 4px;
+}
