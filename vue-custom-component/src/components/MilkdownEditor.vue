@@ -3,7 +3,7 @@ import { useNodeViewFactory, usePluginViewFactory, useWidgetViewFactory } from '
 import { Milkdown, useEditor } from '@milkdown/vue';
 import { defaultValueCtx, Editor, rootCtx } from '@milkdown/kit/core';
 import { nord } from '@milkdown/theme-nord'
-import { blockquoteSchema, commonmark, headingSchema } from '@milkdown/kit/preset/commonmark'
+import { blockquoteSchema, commonmark, getHeadingIds, headingSchema } from '@milkdown/kit/preset/commonmark'
 import { $prose, $view } from '@milkdown/kit/utils';
 import { Plugin } from '@milkdown/kit/prose/state'
 import { Decoration, DecorationSet } from '@milkdown/kit/prose/view';
@@ -50,11 +50,13 @@ useEditor((root) => {
         props: {
           decorations: (state) => {
             const widgets: Decoration[] = []
+            // The id is not an attribute of the heading node. Read it from the state.
+            const headingIds = getHeadingIds(state)
 
             state.doc.descendants((node, pos) => {
               if (node.type === headingSchema.type(ctx)) {
                 widgets.push(getAnchorWidget(pos + 1, {
-                  id: node.attrs.id,
+                  id: headingIds.get(pos),
                   level: node.attrs.level,
                   side: -1,
                 }))
