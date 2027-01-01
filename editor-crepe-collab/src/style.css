@@ -1,0 +1,11 @@
+.peers {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 480px), 1fr));
+  gap: 16px;
+}
+
+.peers > div {
+  min-width: 0;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
